@@ -111,3 +111,18 @@ a{color:inherit}
 .contact-list li:last-child{border-bottom:1px solid var(--line)}
 .contact-list strong{color:var(--gold-deep);font-size:.9rem}
 .contact-list a{text-decoration:none;font-weight:700}
+
+/* تحسين القائمة */
+.site-header .navbar{padding-block:.6rem}
+.navbar-nav{gap:.15rem}
+.navbar-nav .nav-link{padding:.5rem .8rem!important;font-size:.98rem;position:relative;white-space:nowrap}
+.navbar-nav .nav-link::after{content:"";position:absolute;inset-inline:.8rem;bottom:.15rem;height:2px;background:var(--accent-deep,var(--gold-deep));transform:scaleX(0);transition:transform .2s}
+.navbar-nav .nav-link:hover::after,.navbar-nav .nav-link.active::after{transform:scaleX(1)}
+.brand-text{font-weight:700;letter-spacing:.5px;font-size:1.25rem}
+.brand .logo-svg{display:block;flex:none}
+@media(max-width:1199px){
+  .navbar-collapse{padding:.5rem 0 1rem}
+  .navbar-nav .nav-link{padding:.75rem 0!important;border-top:1px solid var(--line)}
+  .navbar-nav .nav-link::after{display:none}
+  .navbar-collapse .btn{margin-top:.8rem;width:100%}
+}

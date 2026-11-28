@@ -137,3 +137,5 @@ a{color:inherit}
 .navbar-toggler{border-color:#c9a227}
 .navbar-toggler-icon{filter:invert(1)}
 @media(max-width:1199px){.navbar-nav .nav-link{border-top-color:#1e2a3b}}
+
+.group-map{display:block;width:100%;max-width:900px;height:auto;margin-inline:auto}

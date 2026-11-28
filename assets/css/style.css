@@ -126,3 +126,14 @@ a{color:inherit}
   .navbar-nav .nav-link::after{display:none}
   .navbar-collapse .btn{margin-top:.8rem;width:100%}
 }
+
+/* هيدر داكن بلمسة ذهبية */
+.site-header{background:#121a26!important;border-bottom:1px solid #c9a227}
+.navbar-nav .nav-link{color:#f5f1e6!important}
+.navbar-nav .nav-link:hover,.navbar-nav .nav-link.active{color:#c9a227!important}
+.navbar-nav .nav-link::after{background:#c9a227}
+.site-header .brand,.site-header .brand-text{color:#fff}
+.site-header .brand span{color:#c9a227}
+.navbar-toggler{border-color:#c9a227}
+.navbar-toggler-icon{filter:invert(1)}
+@media(max-width:1199px){.navbar-nav .nav-link{border-top-color:#1e2a3b}}

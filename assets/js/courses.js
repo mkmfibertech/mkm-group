@@ -6,7 +6,7 @@ const COURSES = {
       desc: "وصف قصير للمادة.",
       status: "available",
       lessons: [
-        { title: "الدرس 1: المقدمة", url: "https://www.youtube.com/watch?v=4WSzZF_Rpus?si=d9J5A2ZI113SjKmK" }
+        { title: "الدرس 1: المقدمة", url: "https://www.youtube.com/watch?v=4WSzZF_Rpus" }
         https://youtu.be/
       ]
     }

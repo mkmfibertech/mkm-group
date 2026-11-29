@@ -2,17 +2,15 @@
    status: "available" (متاح) أو "soon" (قريباً)
    lessons: ضيف الدرس بعنوانه ورابطه. رابط يوتيوب بيتشغل جوه الموقع،
             وأي رابط تاني (فيسبوك، تيك توك...) بيفتح في تبويب جديد.
-            سيب lessons فاضية لو لسه مفيش دروس.
-   الأسماء دي مؤقتة، استبدلها بمواد المنهج الرسمي. */
+            سيب lessons فاضية لو لسه مفيش دروس. */
 const COURSES = {
   track: [
     {
-      title: "المادة الأولى (اكتب اسم المادة)",
+      title: "اسم المادة",
       desc: "وصف قصير للمادة وما سيتعلمه الطالب.",
-      status: "soon",
+      status: "available",
       lessons: [
-        // { title: "الدرس 1: المقدمة", url: "https://www.youtube.com/watch?v=XXXXXXXXXXX" },
-        // { title: "الدرس 2 (تيك توك)", url: "https://www.tiktok.com/@..." },
+        { title: "الدرس 1: المقدمة", url: "https://youtu.be/4WSzZF_Rpus" }
       ]
     },
     {

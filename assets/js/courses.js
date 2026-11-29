@@ -1,14 +1,31 @@
-
+/* ===== محتوى التعليم — عدّل هنا فقط =====
+   status: "available" (متاح) أو "soon" (قريباً)
+   lessons: ضيف الدرس بعنوانه ورابطه. رابط يوتيوب بيتشغل جوه الموقع،
+            وأي رابط تاني (فيسبوك، تيك توك...) بيفتح في تبويب جديد.
+            سيب lessons فاضية لو لسه مفيش دروس.
+   الأسماء دي مؤقتة، استبدلها بمواد المنهج الرسمي. */
 const COURSES = {
   track: [
     {
-      title: "اسم المادة",
-      desc: "وصف قصير للمادة.",
-      status: "available",
+      title: "المادة الأولى (اكتب اسم المادة)",
+      desc: "وصف قصير للمادة وما سيتعلمه الطالب.",
+      status: "soon",
       lessons: [
-        { title: "الدرس 1: المقدمة", url: "https://www.youtube.com/watch?v=4WSzZF_Rpus" }
-        https://youtu.be/
+        // { title: "الدرس 1: المقدمة", url: "https://www.youtube.com/watch?v=XXXXXXXXXXX" },
+        // { title: "الدرس 2 (تيك توك)", url: "https://www.tiktok.com/@..." },
       ]
+    },
+    {
+      title: "المادة الثانية (اكتب اسم المادة)",
+      desc: "وصف قصير للمادة وما سيتعلمه الطالب.",
+      status: "soon",
+      lessons: []
+    },
+    {
+      title: "المادة الثالثة (اكتب اسم المادة)",
+      desc: "وصف قصير للمادة وما سيتعلمه الطالب.",
+      status: "soon",
+      lessons: []
     }
   ],
   ecommerce: [

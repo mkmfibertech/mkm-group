@@ -6,8 +6,8 @@
 const COURSES = {
   track: [
     {
-      title: "اسم المادة",
-      desc: "وصف قصير للمادة.",
+      title: "ماده البرمجه",
+      desc: "هي ماده لسنه ثانيه بكالوريا ثانويه.",
       status: "available",
       lessons: [
         { title: "الدرس 1: المقدمة", url: "https://youtu.be/4WSzZF_Rpus" }

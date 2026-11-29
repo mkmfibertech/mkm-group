@@ -7,23 +7,11 @@ const COURSES = {
   track: [
     {
       title: "اسم المادة",
-      desc: "وصف قصير للمادة وما سيتعلمه الطالب.",
+      desc: "وصف قصير للمادة.",
       status: "available",
       lessons: [
         { title: "الدرس 1: المقدمة", url: "https://youtu.be/4WSzZF_Rpus" }
       ]
-    },
-    {
-      title: "المادة الثانية (اكتب اسم المادة)",
-      desc: "وصف قصير للمادة وما سيتعلمه الطالب.",
-      status: "soon",
-      lessons: []
-    },
-    {
-      title: "المادة الثالثة (اكتب اسم المادة)",
-      desc: "وصف قصير للمادة وما سيتعلمه الطالب.",
-      status: "soon",
-      lessons: []
     }
   ],
   ecommerce: [

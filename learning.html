@@ -42,6 +42,14 @@
       </div>
     </section>
 
+    <section class="section" id="fiber-section" hidden>
+      <div class="container">
+        <h2>تعلّم الفايبر والشبكات</h2>
+        <p class="lead-sm mb-4">قائمة تشغيل كاملة من قناتنا على يوتيوب. اختر الدرس من القائمة داخل المشغل.</p>
+        <div class="player" id="fiber-player"></div>
+      </div>
+    </section>
+
     <section class="section">
       <div class="container text-center">
         <h2>عايز تعرف أول ما ينزل درس جديد؟</h2>
@@ -121,6 +129,16 @@
     });
     renderCourses(COURSES.track, document.getElementById("track-list"), "t");
     renderCourses(COURSES.ecommerce, document.getElementById("ecom-list"), "e");
+    // قائمة تشغيل الفايبر: الصق رابط القائمة هنا (اتركه فاضي لإخفاء القسم)
+    const FIBER_PLAYLIST_URL = "https://www.youtube.com/playlist?list=PLJh_0Jqq77XTOpfq7bsHRDPOwtChUurah";
+    (function () {
+      const m = String(FIBER_PLAYLIST_URL).match(/list=([\w-]+)/);
+      if (!m) return;
+      document.getElementById("fiber-player").innerHTML =
+        `<iframe src="https://www.youtube-nocookie.com/embed/videoseries?list=${m[1]}&rel=0"
+          title="قائمة تشغيل الفايبر" allow="encrypted-media; picture-in-picture" allowfullscreen loading="lazy"></iframe>`;
+      document.getElementById("fiber-section").hidden = false;
+    })();
   </script>
 </body>
 </html>

@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>التوريدات والعقود | MKM Group</title>
+  <meta name="description" content="اطلب أي بضاعة شبكات أو فايبر أو كاميرات ونرد عليك بأفضل سعر، وتنفيذ مشاريع تمديد وصيانة إنترنت للكمبوندات والمولات والشركات من MKM Group.">
+  <meta property="og:title" content="التوريدات والعقود | MKM Group">
+  <meta property="og:locale" content="ar_EG">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;700&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.rtl.min.css" rel="stylesheet">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <meta name="theme-color" content="#121a26">
+  <link href="assets/css/style.css" rel="stylesheet">
+</head>
+<body>
+  <div data-include="header"></div>
+
+  <main>
+    <section class="hero hero-sm">
+      <div class="container">
+        <h1>التوريدات والعقود</h1>
+        <p>محتاج بضاعة؟ قولنا إيه المطلوب ونرد عليك بالسعر. عندك مشروع؟ نتولى التنفيذ.</p>
+        <div class="d-flex flex-wrap gap-2 mt-2">
+          <a class="btn btn-signal" href="#supply">اطلب بضاعة</a>
+          <a class="btn btn-outline-light" href="#projects">اطلب مشروع أو صيانة</a>
+        </div>
+      </div>
+      <div class="strand" aria-hidden="true"></div>
+    </section>
+
+    <!-- ========== التوريدات ========== -->
+    <section class="section" id="supply">
+      <div class="container">
+        <h2>التوريدات</h2>
+        <p class="lead-sm mb-4">مفيش أسعار ثابتة لأن الأسعار بتتغير. ابعتلنا المطلوب ونرجعلك بعرض سعر.</p>
+
+        <div class="dept"><h3>1. ابعتلنا طلبك</h3><p>اكتب إيه البضاعة والكميات، فرد أو شركة.</p></div>
+        <div class="dept"><h3>2. بنراجع السعر</h3><p>بنتواصل مع الموردين ونجيبلك أنسب سعر ومواصفات.</p></div>
+        <div class="dept"><h3>3. بنرد عليك</h3><p>بنبعتلك عرض السعر على واتساب، وانت تقرر.</p></div>
+
+        <div class="row justify-content-center mt-5">
+          <div class="col-lg-7">
+            <h3 class="h4 mb-2">اطلب بضاعة</h3>
+            <p class="lead-sm">اضغط على أمثلة لإضافتها لطلبك، أو اكتب بنفسك.</p>
+            <div class="d-flex flex-wrap gap-2 mb-3" id="chips"></div>
+            <form id="rfq-form" class="form-box">
+              <div class="mb-3"><label class="form-label" for="r-name">الاسم</label>
+                <input class="form-control" id="r-name" name="name" required></div>
+              <div class="mb-3"><label class="form-label" for="r-type">نوع الطلب</label>
+                <select class="form-select" id="r-type" name="type">
+                  <option>فرد</option><option>شركة</option>
+                </select></div>
+              <div class="mb-3"><label class="form-label" for="r-items">المطلوب (الصنف والكمية)</label>
+                <textarea class="form-control" id="r-items" name="items" rows="5" required placeholder="مثال: كابل Cat6 بكرة 305 متر عدد 2"></textarea></div>
+              <div class="mb-3"><label class="form-label" for="r-notes">ملاحظات (المنطقة، ميعاد التسليم)</label>
+                <input class="form-control" id="r-notes" name="notes"></div>
+              <button class="btn btn-mkm w-100" type="submit">أرسل الطلب عبر واتساب</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== العقود والمشاريع ========== -->
+    <section class="section alt" id="projects">
+      <div class="container">
+        <h2>العقود والمشاريع</h2>
+        <p class="lead-sm mb-4">أعمال تمديد وتنفيذ وصيانة للشبكات، بفنيين متخصصين.</p>
+
+        <div class="dept"><h3>تمديد فروع إنترنت و UTP</h3><p>تمديد وتأسيس فروع الشبكة للمباني والمحلات والشركات.</p></div>
+        <div class="dept"><h3>اختبار الشبكة (Pre-test) والتسليم</h3><p>اختبار الشبكات قبل التسليم، لمول أو مبنى، وتجهيزها للتسليم لمشغل الإنترنت.</p></div>
+        <div class="dept"><h3>تمديدات الكمبوندات</h3><p>تمديدات الإنترنت والكابلات داخل الكمبوندات والمجمعات السكنية.</p></div>
+        <div class="dept"><h3>صيانة دورية للإنترنت</h3><p>زيارات متابعة وصيانة للكمبوندات والمباني، بعقد شهري أو سنوي.</p></div>
+        <div class="dept"><h3>مشاريع الشركات الكبرى</h3><p>عندك مشروع كبير؟ ابعتلنا التفاصيل ونرتب لك فريق التنفيذ المناسب.</p></div>
+
+        <div class="row justify-content-center mt-5">
+          <div class="col-lg-7">
+            <h3 class="h4 mb-2">اطلب مشروع أو صيانة</h3>
+            <p class="lead-sm">كل ما التفاصيل أوضح، العرض هيبقى أدق.</p>
+            <form id="project-form" class="form-box">
+              <div class="mb-3"><label class="form-label" for="p-name">الاسم</label>
+                <input class="form-control" id="p-name" name="name" required></div>
+              <div class="mb-3"><label class="form-label" for="p-company">الشركة أو الكمبوند (لو موجود)</label>
+                <input class="form-control" id="p-company" name="company"></div>
+              <div class="mb-3"><label class="form-label" for="p-kind">نوع الطلب</label>
+                <select class="form-select" id="p-kind" name="kind" required>
+                  <option value="">اختر</option>
+                  <option>تمديد فروع إنترنت / UTP</option>
+                  <option>اختبار شبكة (Pre-test) وتسليم</option>
+                  <option>تمديدات كمبوند</option>
+                  <option>صيانة دورية</option>
+                  <option>مشروع شركة كبرى</option>
+                  <option>أخرى</option>
+                </select></div>
+              <div class="mb-3"><label class="form-label" for="p-place">المكان (المدينة / المنطقة)</label>
+                <input class="form-control" id="p-place" name="place" required></div>
+              <div class="mb-3"><label class="form-label" for="p-details">تفاصيل المشروع</label>
+                <textarea class="form-control" id="p-details" name="details" rows="4" placeholder="الحجم التقريبي، الميعاد المطلوب، أي ملاحظات"></textarea></div>
+              <button class="btn btn-mkm w-100" type="submit">أرسل عبر واتساب</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div data-include="footer"></div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/js/main.js"></script>
+  <script>
+    // أمثلة سريعة للبضاعة (عدّلها براحتك)
+    const EXAMPLES = ["كابل UTP Cat6", "كابل فايبر FTTH", "Patch Cord SC/APC", "Fast Connector", "Fiber Coupler", "راك شبكات", "Patch Panel", "كاميرات مراقبة", "جهاز تسجيل DVR/NVR"];
+    const chips = document.getElementById("chips");
+    chips.innerHTML = EXAMPLES.map(x => `<button type="button" class="btn btn-sm btn-outline-dark" data-ex="${x}">+ ${x}</button>`).join("");
+    chips.addEventListener("click", e => {
+      const b = e.target.closest("[data-ex]"); if (!b) return;
+      const t = document.getElementById("r-items");
+      t.value += (t.value && !t.value.endsWith("\n") ? "\n" : "") + b.dataset.ex + " - الكمية: ";
+      t.focus();
+    });
+
+    function sendWA(lines) { window.open(waLink(lines.join("\n")), "_blank", "noopener"); }
+
+    document.getElementById("rfq-form").addEventListener("submit", e => {
+      e.preventDefault(); const d = new FormData(e.target);
+      sendWA(["طلب عرض سعر (توريدات) من موقع MKM Group",
+        `الاسم: ${d.get("name")}`, `النوع: ${d.get("type")}`,
+        `المطلوب:\n${d.get("items")}`, `ملاحظات: ${d.get("notes") || "-"}`]);
+    });
+
+    document.getElementById("project-form").addEventListener("submit", e => {
+      e.preventDefault(); const d = new FormData(e.target);
+      sendWA(["طلب مشروع/صيانة من موقع MKM Group",
+        `الاسم: ${d.get("name")}`, `الشركة/الكمبوند: ${d.get("company") || "-"}`,
+        `النوع: ${d.get("kind")}`, `المكان: ${d.get("place")}`,
+        `التفاصيل: ${d.get("details") || "-"}`]);
+    });
+  </script>
+</body>
+</html>

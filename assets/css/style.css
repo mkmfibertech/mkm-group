@@ -64,7 +64,7 @@ a{color:inherit}
 .social{display:flex;gap:1rem;margin-bottom:.5rem}
 
 /* صفحة التعليم */
-.hero-sm{padding:3.5rem 0 4rem}
+.hero-sm{padding:0.2rem 0 0.5rem;}
 .hero-sm h1{font-size:clamp(1.8rem,4vw,2.6rem)}
 .course-list .accordion-item{border:0;border-top:1px solid var(--line);background:transparent}
 .course-list .accordion-item:last-child{border-bottom:1px solid var(--line)}

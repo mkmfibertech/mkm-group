@@ -18,50 +18,35 @@
   <div data-include="header"></div>
 
   <main>
-        <section class="hero hero-sm">
-      <div class="container hero-flex">
-        <div class="hero-text">
-          <h1>التعليم المجاني</h1>
-          <p>دروس مجانية بالكامل. اختر مسارك وابدأ من أول درس.</p>
+           <section class="section alt">
+      <div class="container">
+        <div class="row g-4">
+
+          <div class="col-lg-4">
+            <div class="form-box h-100" style="padding:1.25rem">
+              <h3 class="h4 fw-bold">ثانويه ثانيه بكالوريا: قسم البرمجة</h3>
+              <p class="lead-sm mb-3">المواد بتتضاف تدريجياً. اللي عليه "متاح" فيه دروس دلوقتي.</p>
+              <div class="accordion course-list" id="track-list"></div>
+            </div>
+          </div>
+
+          <div class="col-lg-4">
+            <div class="form-box h-100" style="padding:1.25rem">
+              <h3 class="h4 fw-bold">التجارة الإلكترونية</h3>
+              <p class="lead-sm mb-3">كورسات عملية للبيع أونلاين على أمازون وجوميا.</p>
+              <div class="accordion course-list" id="ecom-list"></div>
+            </div>
+          </div>
+
+          <div class="col-lg-4" id="fiber-section" hidden>
+            <div class="form-box h-100" style="padding:1.25rem">
+              <h3 class="h4 fw-bold">تعلّم الفايبر والشبكات</h3>
+              <p class="lead-sm mb-3">قائمة تشغيل كاملة من قناتنا على يوتيوب.</p>
+              <div class="player" id="fiber-player"></div>
+            </div>
+          </div>
+
         </div>
-        <img class="hero-emblem" src="assets/images/education.svg" alt="التعليم المجاني" width="170" height="170">
-      </div>
-      <div class="strand" aria-hidden="true"></div>
-    </section>
-
-    <section class="section">
-      <div class="container">
-        <h2>ثانويه ثانيه بكالوريا : قسم البرمجة</h2>
-        <p class="lead-sm mb-4">المواد بتتضاف تدريجياً. اللي عليه "متاح" فيه دروس دلوقتي.</p>
-        <div class="accordion course-list" id="track-list"></div>
-      </div>
-    </section>
-
-
-    <section class="section" id="fiber-section" hidden>
-      <div class="container">
-        <h2>تعلّم الفايبر والشبكات</h2>
-        <p class="lead-sm mb-4">قائمة تشغيل كاملة من قناتنا على يوتيوب. اختر الدرس من القائمة داخل المشغل.</p>
-        <div class="player" id="fiber-player"></div>
-      </div>
-    </section>
-
-    
-    <section class="section alt">
-      <div class="container">
-        <h2>التجارة الإلكترونية</h2>
-        <p class="lead-sm mb-4">كورسات عملية للبيع أونلاين على أمازون وجوميا.</p>
-        <div class="accordion course-list" id="ecom-list"></div>
-      </div>
-    </section>
-
-    
-
-    <section class="section">
-      <div class="container text-center">
-        <h2>عايز تعرف أول ما ينزل درس جديد؟</h2>
-        <p class="lead-sm mx-auto mb-3">ابعتلنا على واتساب وهنضيفك.</p>
-        <a class="btn btn-signal" data-wa href="#">اشترك في التنبيهات</a>
       </div>
     </section>
   </main>

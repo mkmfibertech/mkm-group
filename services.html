@@ -3,9 +3,9 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>IT وعقود الصيانة | MKM Group</title>
-  <meta name="description" content="لحام وإصلاح كابلات الفايبر، صيانة الكمبيوتر وتنزيل الويندوز، كاميرات المراقبة، كونفجريشن الشبكات والفايروول، وعقود صيانة للشركات والكمبوندات من MKM Group.">
-  <meta property="og:title" content="IT وعقود الصيانة | MKM Group">
+  <title>IT وعقود التركيبات والصيانة | MKM Group</title>
+  <meta name="description" content="تركيبات كابلات الشبكة والأكسيس بوينت للمنازل والفلل والشقق، تأسيس شبكات الشركات والمصانع، عقود صيانة دورية للكمبوندات والشركات، وتصليح الكمبيوتر والراوترات من MKM Group.">
+  <meta property="og:title" content="IT وعقود التركيبات والصيانة | MKM Group">
   <meta property="og:locale" content="ar_EG">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;700&display=swap" rel="stylesheet">
@@ -18,14 +18,21 @@
   <div data-include="header"></div>
 
   <main>
-        <section class="hero hero-sm">
-      <div class="container hero-flex">
+    <section class="hero hero-sm">
+      <div class="container hero-flex py-4">
         <div class="hero-text">
           <h1>IT وعقود الصيانة</h1>
-          <p>إصلاح وصيانة وتأمين، من جهاز واحد لشبكة كمبوند كاملة.</p>
-          <div class="d-flex flex-wrap gap-2 mt-2">
-            <a class="btn btn-signal" href="#it-request">اطلب خدمة</a>
-            <a class="btn btn-outline-light" href="#contracts">عقود الصيانة</a>
+          <p>من تركيبات الكابلات والأكسيس بوينت في الفلل والشقق، إلى تجهيز الشركات والمصانع، وعقود الصيانة الدورية للكمبوندات وإصلاح الأجهزة والراوترات.</p>
+          <div class="hero-pills" aria-label="مميزات الخدمة">
+            <span>تركيبات منازل وفلل</span>
+            <span>تأسيس شركات ومصانع</span>
+            <span>صيانة كمبوندات SLA</span>
+            <span>إصلاح كمبيوتر وراوترات</span>
+          </div>
+          <div class="d-flex flex-wrap gap-2 mt-3">
+            <a class="btn btn-signal" href="#contract-builder">صمّم عقدك أو طلبك</a>
+            <a class="btn btn-outline-light" href="#contracts">مسارات العقود</a>
+            <a class="btn btn-outline-light" href="#it-request">اطلب معاينة أو صيانة</a>
           </div>
         </div>
         <img class="hero-emblem" src="assets/images/it.svg" alt="IT وعقود الصيانة" width="170" height="170">
@@ -33,93 +40,417 @@
       <div class="strand" aria-hidden="true"></div>
     </section>
 
-    <section class="section">
-      <div class="container">
-        <h2>خدماتنا</h2>
-        <p class="lead-sm mb-4">اختر الفئة، واطلب الخدمة من النموذج تحت.</p>
-
-        <h3 class="cat-title">الفايبر والإنترنت</h3>
-        <div class="dept"><h3>لحام وإصلاح كابلات الفايبر</h3><p>لحام وإصلاح كابلات الفايبر والإنترنت عند الانقطاع أو التلف.</p></div>
-
-        <h3 class="cat-title">الكمبيوتر</h3>
-        <div class="dept"><h3>صيانة وإصلاح الأجهزة</h3><p>إصلاح أعطال أجهزة الكمبيوتر واللاب توب.</p></div>
-        <div class="dept"><h3>تنزيل الويندوز والبرامج</h3><p>تثبيت وإعداد نظام التشغيل والبرامج الأساسية.</p></div>
-
-        <h3 class="cat-title">الكاميرات</h3>
-        <div class="dept"><h3>كاميرات المراقبة</h3><p>تركيب وصيانة أنظمة كاميرات المراقبة للمنازل والشركات.</p></div>
-
-        <h3 class="cat-title">الشبكات والأمان</h3>
-        <div class="dept"><h3>كونفجريشن السويتشات والراوترات</h3><p>إعداد وإدارة الأجهزة للشبكات والشركات.</p></div>
-        <div class="vendors" aria-label="الماركات المدعومة">
-          <span>Cisco</span><span>HP</span><span>Aruba</span><span>Juniper</span><span>Huawei</span>
-        </div>
-        <div class="dept"><h3>الفايروول</h3><p>إعداد وتأمين الشبكة بقواعد الدخول والخروج وفلترة المحتوى.</p></div>
-        <div class="dept"><h3>النسخ الاحتياطي (Backup)</h3><p>إعداد Veeam لحماية الخوادم والبيانات، مع اختبار الاستعادة.</p></div>
-      </div>
-    </section>
-
+    <!-- ========== مسارات العقود والتركيبات بالترتيب ========== -->
     <section class="section alt" id="contracts">
       <div class="container">
-        <h2>عقود الصيانة</h2>
-        <p class="lead-sm mb-4">عقد شهري أو سنوي يخلّي الشبكة والأجهزة تحت المتابعة. التفاصيل والسعر بيتحددوا حسب الحجم.</p>
-        <div class="row g-3">
+        <h2>أنواع العقود والخدمات الرئيسية</h2>
+        <p class="lead-sm mb-4">نبدأ معك من تأسيس الشبكة وتوزيع الواي فاي في بيتك أو شركتك، ونستمر معك بعقود صيانة دورية وتصليح للأجهزة.</p>
+
+        <div class="row g-3 align-items-stretch">
+          <!-- 1. المنازل والفلل والشقق -->
           <div class="col-md-6">
             <div class="plan">
-              <h3>عقود صيانة الشركات</h3>
+              <span class="plan-tag">01 · سكني</span>
+              <h3>تركيبات المنازل والفلل والشقق</h3>
+              <p class="plan-sub">تغطية واي فاي قوية وشبكة منظمة بدون مناطق ميتة أو أسلاك ظاهرة.</p>
               <ul>
-                <li>زيارات دورية حسب الاتفاق</li>
-                <li>صيانة الشبكة والأجهزة والكاميرات</li>
-                <li>دعم عبر واتساب</li>
-                <li>أولوية عند الأعطال</li>
+                <li>تمديد وتأسيس كابلات الشبكة (Cat6 / Fiber) بين الغرف والأدوار</li>
+                <li>تركيب وبرمجة Access Point وMesh Wi-Fi لتجوال سلس</li>
+                <li>تنظيم الراوتر الرئيسي والراك المنزلي وربط الشاشات الذكية</li>
+                <li>تأسيس كاميرات المراقبة المنزلية والإنتركم الذكي</li>
               </ul>
-              <a class="btn btn-mkm w-100 mt-auto" href="#it-request" data-svc="عقد صيانة: شركة">اطلب عرض سعر</a>
+              <a class="btn btn-mkm w-100 mt-auto" href="#it-request" data-svc="عقد تركيبات: منازل / فلل / شقق سكنية">اطلب معاينة أو تركيب</a>
             </div>
           </div>
+
+          <!-- 2. الشركات والمصانع -->
+          <div class="col-md-6">
+            <div class="plan">
+              <span class="plan-tag">02 · تجاري وصناعي</span>
+              <h3>تركيبات الشركات والمصانع</h3>
+              <p class="plan-sub">نفس دقة التأسيس بحجم أكبر يناسب المكاتب والمخازن وخطوط الإنتاج.</p>
+              <ul>
+                <li>تمديد كابلات الشبكة والفايبر للأقسام والمكاتب والمصانع</li>
+                <li>توزيع وبرمجة Access Points احترافية وفصل شبكة الضيوف</li>
+                <li>تأسيس الراكات والـ Patch Panels وترقيم واختبار النقاط</li>
+                <li>ربط الفروع (VPN)، كاميرات المراقبة، وأجهزة البصمة والـ UPS</li>
+              </ul>
+              <a class="btn btn-mkm w-100 mt-auto" href="#it-request" data-svc="عقد تركيبات: شركات ومصانع">اطلب عرض سعر تركيبات</a>
+            </div>
+          </div>
+
+          <!-- 3. عقود الصيانة الدورية للكمبوندات والشركات -->
           <div class="col-md-6">
             <div class="plan plan-main">
-              <h3>عقود صيانة الكمبوندات</h3>
+              <span class="badge-free">الأكثر طلباً</span>
+              <span class="plan-tag">03 · عقود مستمرة</span>
+              <h3>عقود الصيانة الدورية للكمبوندات والشركات</h3>
+              <p class="plan-sub">متابعة شهرية أو سنوية تحافظ على استقرار الشبكة والأجهزة دون توقف.</p>
               <ul>
-                <li>متابعة دورية لشبكات الإنترنت</li>
-                <li>صيانة التمديدات والفروع</li>
-                <li>صيانة الكاميرات</li>
-                <li>استجابة للأعطال حسب الاتفاق</li>
+                <li>زيارات وقائية دورية + تقارير حالة فنية منتظمة</li>
+                <li>متابعة شبكات الإنترنت والفايبر والتوزيع وصيانة التمديدات</li>
+                <li>إدارة السويتشات والراوترات والفايروول وVeeam Backup</li>
+                <li>صيانة منظومة الكاميرات وأجهزة التسجيل والطابعات</li>
+                <li>دعم عن بُعد + زيارات طوارئ بزمن استجابة SLA محدد</li>
               </ul>
-              <a class="btn btn-signal w-100 mt-auto" href="#it-request" data-svc="عقد صيانة: كمبوند">اطلب عرض سعر</a>
+              <a class="btn btn-signal w-100 mt-auto" href="#it-request" data-svc="عقد صيانة دورية: كمبوندات وشركات">اطلب عرض سعر عقد صيانة</a>
+            </div>
+          </div>
+
+          <!-- 4. تصليح أجهزة الكمبيوتر والراوترات -->
+          <div class="col-md-6">
+            <div class="plan">
+              <span class="plan-tag">04 · صيانة وإصلاح</span>
+              <h3>تصليح أجهزة الكمبيوتر والراوترات</h3>
+              <p class="plan-sub">إصلاح الأعطال الفردية وللشركات، مع شراكات صيانة خارجية للأعطال الدقيقة.</p>
+              <ul>
+                <li>تشخيص وإصلاح أعطال الكمبيوتر واللاب توب (هاردوير وسوفتوير)</li>
+                <li>ترقية SSD وRAM، وتنزيل الويندوز والبرامج والتعريفات</li>
+                <li>فحص وإصلاح الراوترات وأجهزة الـ Access Point وإعادة برمجتها</li>
+                <li>إحالة أعطال البوردات والهاردوير الدقيقة <strong>لشركات خارجية متخصصة</strong> بضمان الجودة</li>
+              </ul>
+              <a class="btn btn-mkm w-100 mt-auto" href="#it-request" data-svc="تصليح أجهزة كمبيوتر أو راوترات">اطلب صيانة أو تصليح</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- جدول مقارنة مستويات الصيانة الدورية -->
+        <div class="mt-5">
+          <h3 class="h4 mb-3">مستويات عقود الصيانة الدورية (شهري / سنوي)</h3>
+          <div class="table-responsive sla-wrap">
+            <table class="table sla-table mb-0">
+              <thead>
+                <tr>
+                  <th>البند</th>
+                  <th>مكاتب وشركات صغيرة</th>
+                  <th>شركات ومصانع (متقدمة)</th>
+                  <th>كمبوندات ومواقع كبرى</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>الزيارات الوقائية الدورية</td>
+                  <td>زيارة واحدة / شهر</td>
+                  <td>زيارتان / شهر</td>
+                  <td>أسبوعية أو حسب جدول الموقع</td>
+                </tr>
+                <tr>
+                  <td>الدعم الفني عن بُعد (Remote)</td>
+                  <td>أثناء ساعات العمل</td>
+                  <td>أولوية متقدمة</td>
+                  <td>أولوية قصوى + متابعة مستمرة</td>
+                </tr>
+                <tr>
+                  <td>زمن الاستجابة للأعطال الطارئة (SLA)</td>
+                  <td>خلال 24 ساعة عمل</td>
+                  <td>4 – 8 ساعات</td>
+                  <td>أولوية قصوى حسب الاتفاق</td>
+                </tr>
+                <tr>
+                  <td>الشبكة والأكسيس بوينت والفايبر</td>
+                  <td>فحص وضبط أساسي</td>
+                  <td>إدارة كاملة للـ VLANs والفايروول</td>
+                  <td>إدارة شاملة + صيانة تمديدات وفايبر</td>
+                </tr>
+                <tr>
+                  <td>إصلاح الكمبيوتر والراوترات</td>
+                  <td>مشمول بالفحص والسوفتوير</td>
+                  <td>مشمول + تنسيق مع شركات إصلاح خارجية</td>
+                  <td>استبدال/إصلاح سريع + تنسيق خارجي</td>
+                </tr>
+                <tr>
+                  <td>النسخ الاحتياطي (Backup) والكاميرات</td>
+                  <td>متابعة الحالة</td>
+                  <td>إدارة Veeam + صيانة الكاميرات</td>
+                  <td>خطة شاملة + تقارير دورية للإدارة</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== البنود الفنية التفصيلية ========== -->
+    <section class="section" id="services-list">
+      <div class="container">
+        <h2>البنود الفنية التي نغطيها</h2>
+        <p class="lead-sm mb-4">تفاصيل الخدمات المتاحة سواء في عقود التركيبات، عقود الصيانة الدورية، أو الطلبات الفردية.</p>
+
+        <h3 class="cat-title">1. التركيبات وتغطية الشبكات (منازل، فلل، شركات، مصانع)</h3>
+        <div class="dept">
+          <h3>تمديد الكابلات وتأسيس النقاط</h3>
+          <p>تمديد كابلات Cat6 وCat6A والفايبر للمنازل والشركات والمصانع، مع ترقيم كل نقطة واختبار الإشارة.</p>
+        </div>
+        <div class="dept">
+          <h3>تركيب وبرمجة الأكسيس بوينت (Access Point &amp; Mesh)</h3>
+          <p>توزيع نقاط الواي فاي في الفلل والشقق والأدوار المتعددة والمصانع لضمان تغطية مستقرة وتجوال سلس (Seamless Roaming).</p>
+        </div>
+        <div class="dept">
+          <h3>تنظيم الراكات وحماية الطاقة (UPS)</h3>
+          <p>تجميع وتنسيق الراك والـ Patch Panel وتركيب وحدات طاقة احتياطية UPS لحماية الراوترات والكاميرات والسيرفرات من انقطاع الكهرباء.</p>
+        </div>
+
+        <h3 class="cat-title">2. الشبكات المتقدمة والأمان والنسخ الاحتياطي</h3>
+        <div class="dept">
+          <h3>كونفجريشن السويتشات والراوترات</h3>
+          <p>إعداد الشبكات الداخلية، تقسيم VLANs، ربط الفروع عبر VPN أو Point-to-Point، وتوزيع الأحمال (Failover) لخطوط الإنترنت.</p>
+        </div>
+        <div class="vendors" aria-label="الماركات المدعومة">
+          <span>Cisco</span><span>HP</span><span>Aruba</span><span>Juniper</span><span>Huawei</span><span>MikroTik</span><span>Ubiquiti</span><span>TP-Link Omada</span>
+        </div>
+        <div class="dept">
+          <h3>الفايروول وإدارة الخوادم</h3>
+          <p>تأمين الشبكة بأجهزة Sophos وFortiGate (قواعد الدخول وفلترة المحتوى)، وإدارة Windows Server وActive Directory وصلاحيات الموظفين.</p>
+        </div>
+        <div class="dept">
+          <h3>النسخ الاحتياطي (Veeam Backup)</h3>
+          <p>إعداد خطط نسخ احتياطي تلقائية لحماية بيانات الشركات والمصانع، مع اختبار الاستعادة الدورية لضمان عدم فقدان البيانات.</p>
+        </div>
+
+        <h3 class="cat-title">3. تصليح أجهزة الكمبيوتر والراوترات</h3>
+        <div class="dept">
+          <h3>إصلاح أجهزة الكمبيوتر واللاب توب</h3>
+          <p>صيانة الهاردوير والسوفتوير، ترقية SSD وRAM، تنزيل الويندوز والبرامج الأساسية، وحل مشاكل البطء والأعطال المتكررة.</p>
+        </div>
+        <div class="dept">
+          <h3>إصلاح الراوترات وأجهزة الشبكة (بالتعاون مع شركات خارجية)</h3>
+          <p>فحص وبرمجة الراوترات والأكسيس بوينت، وفي حالات الأعطال الإلكترونية أو البوردات الدقيقة نتعامل مع <strong>شركات ومراكز صيانة خارجية متخصصة</strong> لإنجاز الإصلاح بأعلى كفاءة.</p>
+        </div>
+
+        <h3 class="cat-title">4. الفايبر والكاميرات وأنظمة التحكم</h3>
+        <div class="dept">
+          <h3>لحام وإصلاح كابلات الفايبر</h3>
+          <p>لحام (Fusion Splicing)، فحص الفقد، وإصلاح انقطاعات كابلات الفايبر داخل الكمبوندات والمباني والشركات.</p>
+        </div>
+        <div class="dept">
+          <h3>كاميرات المراقبة وأجهزة البصمة والإنتركم</h3>
+          <p>تركيب وصيانة كاميرات المراقبة (IP / Analog) وأجهزة التسجيل DVR/NVR، بالإضافة إلى أجهزة الحضور والانصراف (Access Control) والإنتركم.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== مصمم العقد التفاعلي ========== -->
+    <section class="section alt" id="contract-builder">
+      <div class="container">
+        <h2>صمّم عقد التركيب أو الصيانة المناسب لك</h2>
+        <p class="lead-sm mb-4">اختَر نوع الخدمة والمكان، وهنجهّز لك ملخصاً واضحاً تقدر تبعته على واتساب فوراً أو تنقله لنموذج الطلب.</p>
+
+        <div class="row g-4 align-items-start">
+          <div class="col-lg-7">
+            <div class="form-box" id="builder-controls">
+              <div class="row g-3">
+                <div class="col-md-6">
+                  <label class="form-label" for="b-track">نوع الخدمة / العقد المطلوب</label>
+                  <select class="form-select" id="b-track">
+                    <option value="تركيبات كابلات وأكسيس بوينت (منازل / فلل / شقق)">تركيبات كابلات وأكسيس بوينت (منازل / فلل / شقق)</option>
+                    <option value="تركيبات وتأسيس شبكة (شركات / مصانع)">تركيبات وتأسيس شبكة (شركات / مصانع)</option>
+                    <option value="عقد صيانة دورية (شركات / كمبوندات)">عقد صيانة دورية (شركات / كمبوندات)</option>
+                    <option value="تصليح أجهزة كمبيوتر وراوترات">تصليح أجهزة كمبيوتر وراوترات</option>
+                  </select>
+                </div>
+                <div class="col-md-6">
+                  <label class="form-label" for="b-entity">طبيعة المكان</label>
+                  <select class="form-select" id="b-entity">
+                    <option value="فيلا / منزل">فيلا / منزل</option>
+                    <option value="شقة سكنية">شقة سكنية</option>
+                    <option value="شركة / مكتب">شركة / مكتب</option>
+                    <option value="مصنع / مخزن">مصنع / مخزن</option>
+                    <option value="كمبوند / مول تجاري">كمبوند / مول تجاري</option>
+                  </select>
+                </div>
+                <div class="col-md-6">
+                  <label class="form-label" for="b-term">نظام التعاقد</label>
+                  <select class="form-select" id="b-term">
+                    <option value="تنفيذ مشروع / تركيب لمرة واحدة">تنفيذ مشروع / تركيب لمرة واحدة</option>
+                    <option value="عقد صيانة سنوي (أولوية وتوفير)">عقد صيانة سنوي (أولوية وتوفير)</option>
+                    <option value="عقد صيانة شهري مرن">عقد صيانة شهري مرن</option>
+                  </select>
+                </div>
+                <div class="col-md-6">
+                  <label class="form-label" for="b-pcs">عدد الأجهزة أو نقاط الشبكة</label>
+                  <select class="form-select" id="b-pcs">
+                    <option value="1 – 10 أجهزة / نقاط">1 – 10 أجهزة / نقاط</option>
+                    <option value="11 – 25 جهاز / نقطة">11 – 25 جهاز / نقطة</option>
+                    <option value="26 – 50 جهاز / نقطة">26 – 50 جهاز / نقطة</option>
+                    <option value="أكثر من 50 جهاز / نقطة">أكثر من 50 جهاز / نقطة</option>
+                  </select>
+                </div>
+                <div class="col-md-6">
+                  <label class="form-label" for="b-aps">عدد الأكسيس بوينت / الكاميرات</label>
+                  <select class="form-select" id="b-aps">
+                    <option value="1 – 4 وحدات">1 – 4 وحدات</option>
+                    <option value="5 – 12 وحدة">5 – 12 وحدة</option>
+                    <option value="13 – 32 وحدة">13 – 32 وحدة</option>
+                    <option value="أكثر من 32 وحدة">أكثر من 32 وحدة</option>
+                  </select>
+                </div>
+                <div class="col-md-6">
+                  <label class="form-label" for="b-visits">مستوى المتابعة (لعقود الصيانة)</label>
+                  <select class="form-select" id="b-visits">
+                    <option value="معاينة وتنفيذ فقط">معاينة وتنفيذ فقط</option>
+                    <option value="دعم عن بُعد + زيارة شهرية">دعم عن بُعد + زيارة شهرية</option>
+                    <option value="دعم عن بُعد + زيارتان شهرياً + طوارئ">دعم عن بُعد + زيارتان شهرياً + طوارئ</option>
+                    <option value="زيارات أسبوعية / متابعة مكثفة">زيارات أسبوعية / متابعة مكثفة</option>
+                  </select>
+                </div>
+                <div class="col-12">
+                  <span class="form-label d-block">بنود إضافية مطلوبة:</span>
+                  <div class="builder-checks">
+                    <label class="check-chip"><input type="checkbox" value="تمديد كابلات وتوزيع Access Points" checked> <span>تمديد كابلات وAccess Points</span></label>
+                    <label class="check-chip"><input type="checkbox" value="تصليح كمبيوتر أو راوترات"> <span>تصليح كمبيوتر / راوترات</span></label>
+                    <label class="check-chip"><input type="checkbox" value="كاميرات مراقبة / بصمة / إنتركم"> <span>كاميرات / بصمة / إنتركم</span></label>
+                    <label class="check-chip"><input type="checkbox" value="فايروول وسويتشات مُدارة"> <span>فايروول وسويتشات مُدارة</span></label>
+                    <label class="check-chip"><input type="checkbox" value="نسخ احتياطي Veeam / خادم AD"> <span>Backup / خادم AD</span></label>
+                    <label class="check-chip"><input type="checkbox" value="شبكة فايبر / وحدات UPS"> <span>فايبر / وحدات UPS</span></label>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-5">
+            <div class="summary-box">
+              <span class="summary-label">ملخص الطلب المقترح</span>
+              <h3 id="b-rec-title">تركيبات المنازل والفلل</h3>
+              <ul class="summary-list" id="b-summary-list"></ul>
+              <p class="summary-note mb-3">يتم تحديد السعر النهائي وموعد التنفيذ بعد المعاينة أو مراجعة تفاصيل الموقع، بما يشمل التوريدات أو الصيانة الخارجية إذا لزم الأمر.</p>
+              <div class="d-grid gap-2">
+                <button type="button" class="btn btn-signal" id="b-send-wa">أرسل المواصفات عبر واتساب</button>
+                <a href="#it-request" class="btn btn-outline-light" id="b-fill-form">نقل المواصفات لنموذج الطلب بالأسفل</a>
+              </div>
             </div>
           </div>
         </div>
       </div>
     </section>
 
+    <!-- ========== خطوات العمل ========== -->
+    <section class="section" id="process">
+      <div class="container">
+        <h2>إزاي بنبدأ الشغل معاك؟</h2>
+        <p class="lead-sm mb-4">خطوات واضحة سواء لتركيب فيلا، تأسيس مصنع، عقد صيانة كمبوند، أو تصليح أجهزة.</p>
+        <div class="row g-3">
+          <div class="col-md-6 col-lg-3">
+            <div class="step-card">
+              <span class="step-num">01</span>
+              <h3>طلب ومعاينة الموقع</h3>
+              <p>تبعتلنا تفاصيل المكان أو المشكلة، وبنرتب زيارة معاينة فنية لتحديد المسارات ونقاط الضعف.</p>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-3">
+            <div class="step-card">
+              <span class="step-num">02</span>
+              <h3>خطة التنفيذ أو الفحص</h3>
+              <p>بنحدد أماكن الأكسيس بوينت والكابلات، أو نفحص الشبكة والأجهزة والراوترات لتشخيص الأعطال بدقة.</p>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-3">
+            <div class="step-card">
+              <span class="step-num">03</span>
+              <h3>عرض السعر والاتفاق</h3>
+              <p>تستلم عرضاً شفافاً يشمل التركيب أو بنود عقد الصيانة الدورية وزمن الاستجابة، أو تكلفة الإصلاح قبل البدء.</p>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-3">
+            <div class="step-card">
+              <span class="step-num">04</span>
+              <h3>التسليم والمتابعة الدورية</h3>
+              <p>تسليم نظيف ومختبر للتركيبات، أو بدء جدول الصيانة الدورية مع تقارير فنية شهرية.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== الأسئلة الشائعة ========== -->
+    <section class="section alt" id="faq">
+      <div class="container">
+        <h2>أسئلة شائعة</h2>
+        <p class="lead-sm mb-4">إجابات سريعة حول التركيبات المنزلية، الشركات والمصانع، عقود الصيانة، وتصليح الأجهزة.</p>
+        <div class="accordion course-list" id="faqAcc">
+          <div class="accordion-item">
+            <h3 class="accordion-header">
+              <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#fq1" aria-expanded="true">
+                هل بتعملوا تركيبات كابلات وأكسيس بوينت للشقق والفلل المتشطبة؟
+              </button>
+            </h3>
+            <div id="fq1" class="accordion-collapse collapse show" data-bs-parent="#faqAcc">
+              <div class="accordion-body">
+                نعم، ننفذ التمديدات والتركيبات في الوحدات قيد التشطيب أو المتشطبة بالفعل بأقل تأثير بصري ممكن، مع ضبط أجهزة الـ Access Point أو Mesh لتغطية كل الغرف والأدوار بشكل مستقر.
+              </div>
+            </div>
+          </div>
+          <div class="accordion-item">
+            <h3 class="accordion-header">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#fq2" aria-expanded="false">
+                إزاي بتتعاملوا مع تصليح الكمبيوتر والراوترات لو العطل محتاج صيانة هاردوير دقيقة؟
+              </button>
+            </h3>
+            <div id="fq2" class="accordion-collapse collapse" data-bs-parent="#faqAcc">
+              <div class="accordion-body">
+                بنفحص الجهاز أو الراوتر أولاً ونعالج الأعطال البرمجية والكونفجريشن وترقيات الهاردوير مباشرة، وفي حالات أعطال البوردة أو المكونات الدقيقة بنتعاون مع شركات ومراكز صيانة خارجية متخصصة لإتمام الإصلاح بعد إبلاغك بالتكلفة والموافقة عليها.
+              </div>
+            </div>
+          </div>
+          <div class="accordion-item">
+            <h3 class="accordion-header">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#fq3" aria-expanded="false">
+                إزاي بيتحدد سعر عقد الصيانة الدورية للكمبوندات والشركات؟
+              </button>
+            </h3>
+            <div id="fq3" class="accordion-collapse collapse" data-bs-parent="#faqAcc">
+              <div class="accordion-body">
+                السعر بيتحدد بعد المعاينة وحصر عدد الأجهزة والنقاط والكاميرات والراكات، وعدد الزيارات الدورية المطلوبة وزمن الاستجابة المتفق عليه (SLA).
+              </div>
+            </div>
+          </div>
+          <div class="accordion-item">
+            <h3 class="accordion-header">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#fq4" aria-expanded="false">
+                هل العقد أو التركيبات بتشمل الكابلات وقطع الغيار؟
+              </button>
+            </h3>
+            <div id="fq4" class="accordion-collapse collapse" data-bs-parent="#faqAcc">
+              <div class="accordion-body">
+                نقدر نوفر لك الكابلات والأكسيس بوينت والسويتشات وقطع الغيار من قسم التوريدات بسعر واضح ضمن عرض السعر، أو ننفذ المصنعية والتركيب والصيانة على المعدات المتوفرة لديك.
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== نموذج الطلب ========== -->
     <section class="section" id="it-request">
       <div class="container">
         <div class="row justify-content-center">
           <div class="col-lg-7">
-            <h2>اطلب خدمة أو عقد</h2>
-            <p class="lead-sm">املأ البيانات وهتفتح معاك رسالة واتساب جاهزة.</p>
+            <h2>اطلب معاينة أو خدمة أو عقد صيانة</h2>
+            <p class="lead-sm">املأ البيانات وهتفتح معاك رسالة واتساب جاهزة بكل التفاصيل.</p>
             <form id="it-form" class="form-box">
               <div class="mb-3"><label class="form-label" for="name">الاسم</label>
                 <input class="form-control" id="name" name="name" required></div>
-              <div class="mb-3"><label class="form-label" for="company">الشركة أو الكمبوند (لو موجود)</label>
+              <div class="mb-3"><label class="form-label" for="company">الشركة / المصنع / الكمبوند (أو نوع السكن)</label>
                 <input class="form-control" id="company" name="company"></div>
               <div class="mb-3"><label class="form-label" for="service">المطلوب</label>
                 <select class="form-select" id="service" name="service" required>
                   <option value="">اختر</option>
+                  <option>عقد تركيبات: منازل / فلل / شقق سكنية</option>
+                  <option>عقد تركيبات: شركات ومصانع</option>
+                  <option>عقد صيانة دورية: كمبوندات وشركات</option>
+                  <option>تصليح أجهزة كمبيوتر أو راوترات</option>
                   <option>لحام وإصلاح كابلات فايبر / إنترنت</option>
-                  <option>صيانة وإصلاح كمبيوتر / لاب توب</option>
-                  <option>تنزيل ويندوز وبرامج</option>
-                  <option>كاميرات مراقبة</option>
                   <option>كونفجريشن سويتشات وراوترات</option>
-                  <option>فايروول</option>
+                  <option>فايروول (Sophos / FortiGate)</option>
                   <option>Backup (Veeam)</option>
-                  <option>عقد صيانة: شركة</option>
-                  <option>عقد صيانة: كمبوند</option>
+                  <option>كاميرات مراقبة / بصمة / إنتركم</option>
                   <option>أخرى</option>
                 </select></div>
               <div class="mb-3"><label class="form-label" for="place">المكان (المدينة / المنطقة)</label>
                 <input class="form-control" id="place" name="place"></div>
-              <div class="mb-3"><label class="form-label" for="details">تفاصيل (المشكلة، الماركة، عدد الأجهزة)</label>
-                <textarea class="form-control" id="details" name="details" rows="3"></textarea></div>
+              <div class="mb-3"><label class="form-label" for="details">تفاصيل (مساحة المكان، عدد الغرف/الأجهزة، نوع العطل، أو مواصفات العقد)</label>
+                <textarea class="form-control" id="details" name="details" rows="4"></textarea></div>
               <button class="btn btn-mkm w-100" type="submit">أرسل عبر واتساب</button>
             </form>
           </div>
@@ -133,17 +464,92 @@
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
   <script src="assets/js/main.js"></script>
   <script>
-    // زر العقد يختار الخيار المناسب في النموذج
+    // زر الباقة يختار الخيار المناسب في النموذج
     document.querySelectorAll("[data-svc]").forEach(a => a.addEventListener("click", () => {
       document.getElementById("service").value = a.dataset.svc;
     }));
+
+    // مصمم العقد والتركيب التفاعلي
+    const builder = {
+      track: document.getElementById("b-track"),
+      entity: document.getElementById("b-entity"),
+      term: document.getElementById("b-term"),
+      pcs: document.getElementById("b-pcs"),
+      aps: document.getElementById("b-aps"),
+      visits: document.getElementById("b-visits"),
+      recTitle: document.getElementById("b-rec-title"),
+      list: document.getElementById("b-summary-list")
+    };
+
+    const TRACK_MAP = {
+      "تركيبات كابلات وأكسيس بوينت (منازل / فلل / شقق)": "عقد تركيبات: منازل / فلل / شقق سكنية",
+      "تركيبات وتأسيس شبكة (شركات / مصانع)": "عقد تركيبات: شركات ومصانع",
+      "عقد صيانة دورية (شركات / كمبوندات)": "عقد صيانة دورية: كمبوندات وشركات",
+      "تصليح أجهزة كمبيوتر وراوترات": "تصليح أجهزة كمبيوتر أو راوترات"
+    };
+
+    function getBuilderData() {
+      const extras = [...document.querySelectorAll(".builder-checks input:checked")].map(i => i.value);
+      const track = builder.track.value;
+      return {
+        track,
+        svcOption: TRACK_MAP[track] || "أخرى",
+        entity: builder.entity.value,
+        term: builder.term.value,
+        pcs: builder.pcs.value,
+        aps: builder.aps.value,
+        visits: builder.visits.value,
+        extras
+      };
+    }
+
+    function renderBuilder() {
+      const d = getBuilderData();
+      builder.recTitle.textContent = d.track;
+      const items = [
+        ["طبيعة المكان", d.entity],
+        ["نظام التعاقد", d.term],
+        ["الأجهزة / النقاط", d.pcs],
+        ["الأكسيس بوينت / الكاميرات", d.aps],
+        ["المتابعة", d.visits],
+        ["البنود المطلوبة", d.extras.length ? d.extras.join("، ") : "تحديد عند المعاينة"]
+      ];
+      builder.list.innerHTML = items.map(([k, v]) => `<li><strong>${k}:</strong> <span>${v}</span></li>`).join("");
+    }
+
+    function formatBuilderText(d) {
+      return [
+        `المسار المطلوب: ${d.track}`,
+        `طبيعة المكان: ${d.entity}`,
+        `نظام التعاقد: ${d.term}`,
+        `الأجهزة / النقاط: ${d.pcs}`,
+        `الأكسيس بوينت / الكاميرات: ${d.aps}`,
+        `مستوى المتابعة: ${d.visits}`,
+        `البنود المطلوبة: ${d.extras.length ? d.extras.join("، ") : "لا يوجد"}`
+      ].join("\n");
+    }
+
+    document.getElementById("builder-controls").addEventListener("change", renderBuilder);
+    renderBuilder();
+
+    document.getElementById("b-send-wa").addEventListener("click", () => {
+      const d = getBuilderData();
+      window.open(waLink("طلب عرض سعر (IT وعقود الصيانة - MKM Group)\n" + formatBuilderText(d)), "_blank", "noopener");
+    });
+
+    document.getElementById("b-fill-form").addEventListener("click", () => {
+      const d = getBuilderData();
+      document.getElementById("service").value = d.svcOption;
+      document.getElementById("details").value = formatBuilderText(d);
+    });
+
     document.getElementById("it-form").addEventListener("submit", e => {
       e.preventDefault();
       const d = new FormData(e.target);
       const msg = ["طلب IT من موقع MKM Group",
-        `الاسم: ${d.get("name")}`, `الشركة/الكمبوند: ${d.get("company") || "-"}`,
-        `المطلوب: ${d.get("service")}`, `المكان: ${d.get("place") || "-"}`,
-        `تفاصيل: ${d.get("details") || "-"}`].join("\n");
+        `الاسم: ${d.get("name")}`, `المكان/الجهة: ${d.get("company") || "-"}`,
+        `المطلوب: ${d.get("service")}`, `المنطقة: ${d.get("place") || "-"}`,
+        `تفاصيل:\n${d.get("details") || "-"}`].join("\n");
       window.open(waLink(msg), "_blank", "noopener");
     });
   </script>

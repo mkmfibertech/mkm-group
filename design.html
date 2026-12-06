@@ -23,7 +23,10 @@
         <div class="hero-text">
         <h1>التصميم والبرمجة</h1>
         <p>موقعك وتطبيقك ومطبوعاتك، بهوية واحدة واضحة.</p>
-        <a class="btn btn-signal mt-2" href="#design-request">ابدأ مشروعك</a>
+        <div class="d-flex flex-wrap gap-2 mt-2">
+          <a class="btn btn-signal" href="#design-request">ابدأ مشروعك</a>
+          <a class="btn btn-outline-light" href="#printers">دليل المطابع (مجاني)</a>
+        </div>
         </div>
         <img class="hero-emblem" src="assets/images/design.svg" alt="التصميم والبرمجة" width="170" height="170">
       </div>
@@ -34,22 +37,140 @@
       <div class="container">
         <h2>خدماتنا</h2>
         <p class="lead-sm mb-4">نتعاون مع شركاء متخصصين في التنفيذ، وبنراجع الشغل قبل التسليم.</p>
-        <div class="dept">
-          <h3>مطبوعات وهوية بصرية</h3>
-          <p>لوجو، كروت شخصية، بروشورات، فلايرز، ولافتات. بملفات جاهزة للطباعة.</p>
-        </div>
-        <div class="dept">
-          <h3>مواقع إلكترونية</h3>
-          <p>مواقع تعريفية للشركات، صفحات هبوط، ومتاجر إلكترونية. متوافقة مع الموبايل ومجهزة لمحركات البحث.</p>
-        </div>
-        <div class="dept">
-          <h3>تطبيقات وبرامج</h3>
-          <p>برامج إدارة وتطبيقات حسب احتياج النشاط، بالتنسيق مع مطورين متخصصين.</p>
+        <div class="row g-3">
+          <div class="col-md-4">
+            <div class="form-box h-100 d-flex flex-column">
+              <h3 class="h4 fw-bold">مطبوعات وهوية بصرية</h3>
+              <ul class="lead-sm ps-3 mb-3">
+                <li>لوجو وهوية بصرية</li>
+                <li>كروت شخصية</li>
+                <li>بروشورات وفلايرز</li>
+                <li>لافتات</li>
+              </ul>
+              <p class="lead-sm">بملفات جاهزة للطباعة.</p>
+              <a class="btn btn-mkm mt-auto" href="#design-request" data-kind="مطبوعات (كروت، بروشورات، لافتات)">اطلب مطبوعات</a>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="form-box h-100 d-flex flex-column">
+              <h3 class="h4 fw-bold">مواقع إلكترونية</h3>
+              <ul class="lead-sm ps-3 mb-3">
+                <li>مواقع تعريفية للشركات</li>
+                <li>صفحات هبوط</li>
+                <li>متاجر إلكترونية</li>
+              </ul>
+              <p class="lead-sm">متوافقة مع الموبايل ومجهزة لمحركات البحث.</p>
+              <a class="btn btn-mkm mt-auto" href="#design-request" data-kind="موقع إلكتروني">اطلب موقع</a>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="form-box h-100 d-flex flex-column">
+              <h3 class="h4 fw-bold">تطبيقات وبرامج</h3>
+              <ul class="lead-sm ps-3 mb-3">
+                <li>برامج إدارة</li>
+                <li>تطبيقات حسب احتياج النشاط</li>
+              </ul>
+              <p class="lead-sm">بالتنسيق مع مطورين متخصصين.</p>
+              <a class="btn btn-mkm mt-auto" href="#design-request" data-kind="تطبيق أو برنامج">اطلب تطبيق</a>
+            </div>
+          </div>
         </div>
       </div>
     </section>
 
     <section class="section alt">
+      <div class="container">
+        <h2>إزاي بنشتغل</h2>
+        <div class="row g-3 mt-1">
+          <div class="col-md-4"><div class="form-box h-100"><h3 class="h5 fw-bold">1. احكيلنا فكرتك</h3><p class="mb-0 lead-sm">قولنا نشاطك وإيه المطلوب وأي مواعيد مهمة.</p></div></div>
+          <div class="col-md-4"><div class="form-box h-100"><h3 class="h5 fw-bold">2. نقترح ونسعّر</h3><p class="mb-0 lead-sm">بنبعتلك تصور مبدئي وعرض سعر على واتساب.</p></div></div>
+          <div class="col-md-4"><div class="form-box h-100"><h3 class="h5 fw-bold">3. ننفّذ ونسلّم</h3><p class="mb-0 lead-sm">بعد الاتفاق بننفّذ ونراجع الشغل معاك قبل التسليم.</p></div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== دليل المطابع (مجاني) ========== -->
+    <section class="section alt" id="printers">
+      <div class="container">
+        <h2>دليل المطابع <span class="badge-free">مجاني</span></h2>
+        <p class="lead-sm mb-4">دليل كامل للمطابع بعنوانها وأرقامها وخدماتها. صاحب المطبعة يسجّل مجاناً، والمصمم يلاقي المطبعة المناسبة من غير بحث طويل.</p>
+
+        <h3 class="h4 mb-3">ابحث عن مطبعة</h3>
+        <div class="row g-2 mb-3">
+          <div class="col-md-4"><input class="form-control" id="f-q" placeholder="ابحث بالاسم أو المنطقة" aria-label="بحث"></div>
+          <div class="col-6 col-md-4"><select class="form-select" id="f-city" aria-label="المحافظة"><option value="">كل المحافظات</option></select></div>
+          <div class="col-6 col-md-4"><select class="form-select" id="f-svc" aria-label="نوع الطباعة"><option value="">كل أنواع الطباعة</option></select></div>
+        </div>
+        <div class="row g-3 mb-5" id="printer-list"></div>
+
+        <div class="row g-4">
+          <div class="col-lg-7">
+            <form id="printer-form" class="form-box">
+              <h3 class="h4 mb-1">سجّل مطبعتك مجاناً</h3>
+              <p class="lead-sm">كل ما البيانات أكمل، ظهور مطبعتك أقوى. بنراجع البيانات قبل النشر.</p>
+
+              <h4 class="h6 fw-bold mt-3">بيانات المطبعة</h4>
+              <div class="row g-3 mb-3">
+                <div class="col-md-6"><label class="form-label" for="pr-name">اسم المطبعة *</label><input class="form-control" id="pr-name" required></div>
+                <div class="col-md-6"><label class="form-label" for="pr-owner">اسم المسؤول *</label><input class="form-control" id="pr-owner" required></div>
+                <div class="col-md-6"><label class="form-label" for="pr-phone">رقم واتساب *</label><input class="form-control" id="pr-phone" dir="ltr" inputmode="tel" placeholder="01XXXXXXXXX" required></div>
+                <div class="col-md-6"><label class="form-label" for="pr-phones">أرقام تليفون أخرى</label><input class="form-control" id="pr-phones" dir="ltr" placeholder="افصل بين الأرقام بفاصلة"></div>
+              </div>
+
+              <h4 class="h6 fw-bold">العنوان</h4>
+              <div class="row g-3 mb-3">
+                <div class="col-md-6"><label class="form-label" for="pr-city">المحافظة *</label><input class="form-control" id="pr-city" required></div>
+                <div class="col-md-6"><label class="form-label" for="pr-area">المنطقة / الحي *</label><input class="form-control" id="pr-area" required></div>
+                <div class="col-12"><label class="form-label" for="pr-address">العنوان بالتفصيل *</label><input class="form-control" id="pr-address" required placeholder="الشارع، رقم المحل، الدور"></div>
+                <div class="col-md-6"><label class="form-label" for="pr-landmark">علامة مميزة</label><input class="form-control" id="pr-landmark" placeholder="بجوار..."></div>
+                <div class="col-md-6"><label class="form-label" for="pr-map">رابط الموقع على خرائط جوجل</label><input class="form-control" id="pr-map" dir="ltr" placeholder="https://maps.google.com/..."></div>
+                <div class="col-12"><label class="form-label" for="pr-hours">مواعيد العمل</label><input class="form-control" id="pr-hours" placeholder="مثال: من السبت للخميس، 10 ص - 9 م"></div>
+              </div>
+
+              <h4 class="h6 fw-bold">الخدمات</h4>
+              <div class="mb-2"><label class="form-label d-block">أنواع الطباعة المتاحة *</label>
+                <div id="pr-svcs" class="d-flex flex-wrap gap-3"></div></div>
+              <div class="mb-3"><label class="form-label d-block">خدمات إضافية</label>
+                <div id="pr-extras" class="d-flex flex-wrap gap-3"></div></div>
+              <div class="row g-3 mb-3">
+                <div class="col-md-6"><label class="form-label" for="pr-max">أكبر مقاس طباعة</label><input class="form-control" id="pr-max" placeholder="مثال: 100×70 سم"></div>
+                <div class="col-md-6"><label class="form-label" for="pr-min">الحد الأدنى للطلب</label><input class="form-control" id="pr-min" placeholder="مثال: 100 كارت"></div>
+                <div class="col-12"><label class="form-label" for="pr-files">صيغ الملفات المقبولة</label><input class="form-control" id="pr-files" placeholder="مثال: PDF, AI, PSD, CDR"></div>
+                <div class="col-12"><label class="form-label" for="pr-note">نبذة عن المطبعة</label><textarea class="form-control" id="pr-note" rows="3"></textarea></div>
+              </div>
+
+              <div class="form-check mb-3">
+                <input class="form-check-input" type="checkbox" id="pr-consent" required>
+                <label class="form-check-label" for="pr-consent">أقرّ بصحة البيانات، وأوافق على نشرها (الاسم والعنوان وأرقام التليفون والخدمات) في الدليل، وأفهم أن MKM Group وسيط معلومات فقط.</label>
+              </div>
+              <button class="btn btn-mkm w-100" type="submit">أرسل التسجيل عبر واتساب</button>
+            </form>
+          </div>
+
+          <div class="col-lg-5">
+            <form id="need-form" class="form-box">
+              <h3 class="h4 mb-1">محتاج مطبعة؟</h3>
+              <p class="lead-sm">قولنا إيه المطلوب وهنرشحلك مطبعة مناسبة.</p>
+              <div class="mb-3"><label class="form-label" for="nd-name">الاسم</label><input class="form-control" id="nd-name" required></div>
+              <div class="mb-3"><label class="form-label" for="nd-city">المحافظة والمنطقة</label><input class="form-control" id="nd-city" required></div>
+              <div class="mb-3"><label class="form-label" for="nd-svc">نوع الطباعة</label>
+                <select class="form-select" id="nd-svc" required><option value="">اختر</option></select></div>
+              <div class="mb-3"><label class="form-label" for="nd-what">المطلوب طباعته والكمية</label>
+                <textarea class="form-control" id="nd-what" rows="4" required placeholder="مثال: 500 كارت شخصي ورق كوشيه"></textarea></div>
+              <button class="btn btn-mkm w-100" type="submit">أرسل الطلب عبر واتساب</button>
+            </form>
+          </div>
+        </div>
+        <div class="form-box mt-4" role="note" aria-label="إخلاء مسؤولية">
+          <h3 class="h6 fw-bold mb-2">إخلاء مسؤولية</h3>
+          <p class="lead-sm mb-2">دليل المطابع خدمة مجانية بتعرض بيانات المطابع (العنوان وأرقام التواصل والخدمات) زي ما سجّلها أصحابها، وهدفها تسهيل التواصل بين المصممين والمطابع. بنراجع البيانات قدر الإمكان، لكن مش بنضمن دقتها أو استمرار صحتها.</p>
+          <p class="lead-sm mb-2">MKM Group وسيط معلومات فقط، وليست طرفاً في أي اتفاق أو تعامل بين المصمم والمطبعة، ومش مسؤولة عن جودة الطباعة أو أخطائها، ولا الأسعار أو مواعيد التسليم، ولا أي خلاف أو خسارة تنتج عن التعامل بينهم.</p>
+          <p class="lead-sm mb-0">ننصحك تراجع العينة وتتفق على السعر والمواصفات وموعد التسليم كتابةً مع المطبعة قبل بدء الطباعة.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
       <div class="container">
         <h2>أعمالنا</h2>
         <p class="lead-sm mb-4">مشاريع نفذناها مع عملائنا.</p>
@@ -57,7 +178,7 @@
       </div>
     </section>
 
-    <section class="section" id="design-request">
+    <section class="section alt" id="design-request">
       <div class="container">
         <div class="row justify-content-center">
           <div class="col-lg-7">
@@ -91,11 +212,12 @@
   <script src="assets/js/main.js"></script>
   <script>
     const esc = s => String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+    const LIST = (typeof PROJECTS !== "undefined") ? PROJECTS : [];
     const box = document.getElementById("projects");
-    if (!PROJECTS.length) {
+    if (!LIST.length) {
       box.innerHTML = '<div class="col-12"><p class="text-muted mb-0">بنجهّز معرض الأعمال. تواصل معنا لو عايز تشوف نماذج من شغلنا.</p></div>';
     } else {
-      box.innerHTML = PROJECTS.map(p => {
+      box.innerHTML = LIST.map(p => {
         const img = p.image ? `<img src="${esc(p.image)}" alt="${esc(p.title)}" loading="lazy">` : "";
         const link = p.url ? `<a href="${esc(p.url)}" target="_blank" rel="noopener">زيارة المشروع</a>` : "";
         return `<div class="col-md-6 col-lg-4"><article class="project">${img}
@@ -103,12 +225,96 @@
           <h3>${esc(p.title)}</h3><p>${esc(p.desc || "")}</p>${link}</div></article></div>`;
       }).join("");
     }
+    document.querySelectorAll("[data-kind]").forEach(a => a.addEventListener("click", () => {
+      document.getElementById("kind").value = a.dataset.kind;
+    }));
     document.getElementById("design-form").addEventListener("submit", e => {
       e.preventDefault();
       const d = new FormData(e.target);
       const msg = ["طلب مشروع من موقع MKM Group", `الاسم: ${d.get("name")}`,
         `النوع: ${d.get("kind")}`, `الوصف: ${d.get("details") || "-"}`].join("\n");
       window.open(waLink(msg), "_blank", "noopener");
+    });
+
+    // ===== دليل المطابع =====
+    // أضف المطبعة في PRINTERS بعد ما تراجع بياناتها وتتصل بصاحبها.
+    // whatsapp بالصيغة الدولية بدون + (مثال: 201012345678)، و phones أرقام عادية.
+    const PRINTER_SERVICES = ["طباعة ديجيتال", "أوفست", "سيلك سكرين", "لافتات وفليكس", "طباعة على التيشيرتات (DTF)", "طباعة على الأكواب والهدايا", "ستيكرات وقص", "كروت وبروشورات", "كتب وكتالوجات وتجليد", "تغليف وعلب", "طباعة UV"];
+    const PRINTER_EXTRAS = ["توصيل", "تصميم داخل المطبعة", "تنفيذ مستعجل", "استلام الملفات أونلاين"];
+    const PRINTERS = [
+      // {
+      //   name: "اسم المطبعة", city: "القاهرة", area: "وسط البلد", address: "الشارع، رقم المحل", landmark: "بجوار...",
+      //   whatsapp: "201000000000", phones: ["0225555555"], hours: "السبت - الخميس، 10 ص - 9 م",
+      //   mapUrl: "https://maps.google.com/...", services: ["طباعة ديجيتال", "أوفست"], extras: ["توصيل"],
+      //   maxSize: "100×70 سم", minOrder: "100 كارت", files: "PDF, AI, PSD", note: "نبذة قصيرة"
+      // },
+    ];
+
+    const cityEl = document.getElementById("f-city"), svcEl = document.getElementById("f-svc"), qEl = document.getElementById("f-q");
+    [...new Set(PRINTERS.map(p => p.city))].forEach(c => cityEl.insertAdjacentHTML("beforeend", `<option>${esc(c)}</option>`));
+    const checkbox = (name, v, i) => `<div class="form-check"><input class="form-check-input" type="checkbox" name="${name}" value="${esc(v)}" id="${name}-${i}"><label class="form-check-label" for="${name}-${i}">${esc(v)}</label></div>`;
+    PRINTER_SERVICES.forEach((x, i) => {
+      svcEl.insertAdjacentHTML("beforeend", `<option>${esc(x)}</option>`);
+      document.getElementById("nd-svc").insertAdjacentHTML("beforeend", `<option>${esc(x)}</option>`);
+      document.getElementById("pr-svcs").insertAdjacentHTML("beforeend", checkbox("svc", x, i));
+    });
+    PRINTER_EXTRAS.forEach((x, i) => document.getElementById("pr-extras").insertAdjacentHTML("beforeend", checkbox("extra", x, i)));
+
+    const row = (label, val) => val ? `<li><strong>${label}:</strong> ${val}</li>` : "";
+    function renderPrinters() {
+      const list = document.getElementById("printer-list");
+      const city = cityEl.value, svc = svcEl.value, q = qEl.value.trim();
+      const shown = PRINTERS.filter(p =>
+        (!city || p.city === city) && (!svc || (p.services || []).includes(svc)) &&
+        (!q || [p.name, p.city, p.area, p.address].join(" ").includes(q)));
+      if (!shown.length) {
+        list.innerHTML = '<div class="col-12"><p class="text-muted mb-0">' +
+          (PRINTERS.length ? "مفيش مطابع بالاختيار ده دلوقتي." : "الدليل بيتجهّز. سجّل مطبعتك مجاناً من النموذج تحت.") + '</p></div>';
+        return;
+      }
+      list.innerHTML = shown.map(p => {
+        const msg = encodeURIComponent("مرحباً، وصلتلك من دليل المطابع في MKM Group.");
+        const chips = (p.services || []).map(x => `<span class="badge-soon me-1 d-inline-block mb-1">${esc(x)}</span>`).join("");
+        const extras = (p.extras || []).map(x => `<span class="badge-free me-1 d-inline-block mb-1">${esc(x)}</span>`).join("");
+        const phones = (p.phones || []).map(t => `<a href="tel:${esc(t.replace(/[^\d+]/g, ""))}" dir="ltr">${esc(t)}</a>`).join(" - ");
+        const map = p.mapUrl && /^https:\/\//.test(p.mapUrl) ? `<a href="${esc(p.mapUrl)}" target="_blank" rel="noopener">الموقع على الخريطة</a>` : "";
+        const addr = [p.address, p.area, p.city].filter(Boolean).map(esc).join("، ") + (p.landmark ? " (" + esc(p.landmark) + ")" : "");
+        return `<div class="col-md-6 col-lg-4"><div class="form-box h-100 d-flex flex-column">
+          <h4 class="h5 fw-bold mb-2">${esc(p.name)}</h4>
+          <ul class="list-unstyled lead-sm mb-2">
+            ${row("العنوان", addr)}${row("تليفون", phones)}${row("مواعيد العمل", esc(p.hours || ""))}
+            ${row("أكبر مقاس", esc(p.maxSize || ""))}${row("الحد الأدنى", esc(p.minOrder || ""))}${row("الملفات", esc(p.files || ""))}
+          </ul>
+          <div class="mb-2">${chips}${extras}</div>
+          ${p.note ? `<p class="lead-sm">${esc(p.note)}</p>` : ""}
+          <div class="d-flex flex-wrap gap-2 mt-auto align-items-center">
+            <a class="btn btn-mkm" href="https://wa.me/${esc(p.whatsapp)}?text=${msg}" target="_blank" rel="noopener">واتساب</a>${map}
+          </div>
+        </div></div>`;
+      }).join("");
+    }
+    [cityEl, svcEl].forEach(el => el.addEventListener("change", renderPrinters));
+    qEl.addEventListener("input", renderPrinters);
+    renderPrinters();
+
+    const val = id => document.getElementById(id).value.trim();
+    const checked = sel => [...document.querySelectorAll(sel + ":checked")].map(i => i.value);
+    document.getElementById("printer-form").addEventListener("submit", e => {
+      e.preventDefault();
+      if (!checked('#pr-svcs input').length) { alert("اختر نوع طباعة واحد على الأقل."); return; }
+      window.open(waLink(["تسجيل مطبعة جديد (دليل المطابع)",
+        `اسم المطبعة: ${val("pr-name")}`, `المسؤول: ${val("pr-owner")}`,
+        `واتساب: ${val("pr-phone")}`, `أرقام أخرى: ${val("pr-phones") || "-"}`,
+        `المحافظة: ${val("pr-city")}`, `المنطقة: ${val("pr-area")}`, `العنوان: ${val("pr-address")}`,
+        `علامة مميزة: ${val("pr-landmark") || "-"}`, `الخريطة: ${val("pr-map") || "-"}`, `مواعيد العمل: ${val("pr-hours") || "-"}`,
+        `الأنواع: ${checked("#pr-svcs input").join("، ")}`, `خدمات إضافية: ${checked("#pr-extras input").join("، ") || "-"}`,
+        `أكبر مقاس: ${val("pr-max") || "-"}`, `الحد الأدنى: ${val("pr-min") || "-"}`, `الملفات: ${val("pr-files") || "-"}`,
+        `نبذة: ${val("pr-note") || "-"}`, "الموافقة على النشر: نعم"].join("\n")), "_blank", "noopener");
+    });
+    document.getElementById("need-form").addEventListener("submit", e => {
+      e.preventDefault();
+      window.open(waLink(["طلب مطبعة (دليل المطابع)", `الاسم: ${val("nd-name")}`, `المنطقة: ${val("nd-city")}`,
+        `نوع الطباعة: ${val("nd-svc")}`, `المطلوب: ${val("nd-what")}`].join("\n")), "_blank", "noopener");
     });
   </script>
 </body>

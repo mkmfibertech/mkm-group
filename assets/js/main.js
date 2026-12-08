@@ -68,4 +68,39 @@ function initRequestForm() {
   });
 }
 
-document.addEventListener("DOMContentLoaded", () => { loadComponents(); initRequestForm(); });
+/* ظهور تدريجي للعناصر عند التمرير بدون مكتبات إضافية */
+function initScrollAnimations() {
+  const targets = document.querySelectorAll(
+    ".section > .container > h2, .section > .container > .lead-sm, " +
+    ".section > .container > .row, .section > .container > .dept, " +
+    ".section > .container > .project, .section > .container > .form-box, " +
+    ".section > .container > .course-list, .section > .container > .table-responsive, " +
+    ".section > .container > .vendors"
+  );
+
+  targets.forEach((el, index) => {
+    el.classList.add("reveal-on-scroll");
+    el.style.setProperty("--reveal-delay", `${Math.min(index % 5, 4) * 70}ms`);
+  });
+
+  if (!("IntersectionObserver" in window)) {
+    targets.forEach(el => el.classList.add("is-visible"));
+    return;
+  }
+
+  const observer = new IntersectionObserver(entries => {
+    entries.forEach(entry => {
+      if (!entry.isIntersecting) return;
+      entry.target.classList.add("is-visible");
+      observer.unobserve(entry.target);
+    });
+  }, { threshold: 0.12, rootMargin: "0px 0px -40px 0px" });
+
+  targets.forEach(el => observer.observe(el));
+}
+
+document.addEventListener("DOMContentLoaded", async () => {
+  await loadComponents();
+  initRequestForm();
+  initScrollAnimations();
+});

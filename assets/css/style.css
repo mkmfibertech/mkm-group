@@ -260,3 +260,10 @@ a{color:inherit}
   .section > .container > h2{font-size:1.65rem}
   .dept:not(.featured){padding:1rem}
 }
+
+/* ظهور هادئ للعناصر عند دخولها الشاشة */
+.reveal-on-scroll{opacity:0;transform:translateY(22px);transition:opacity .65s ease,transform .65s cubic-bezier(.22,1,.36,1);transition-delay:var(--reveal-delay,0ms);will-change:opacity,transform}
+.reveal-on-scroll.is-visible{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){
+  .reveal-on-scroll{opacity:1;transform:none;transition:none}
+}

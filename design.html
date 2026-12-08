@@ -299,17 +299,34 @@
 
     const val = id => document.getElementById(id).value.trim();
     const checked = sel => [...document.querySelectorAll(sel + ":checked")].map(i => i.value);
+    // يحوّل رقم مصري (01XXXXXXXXX) للصيغة الدولية (201XXXXXXXXX)
+    const intl = n => { let d = String(n).replace(/\D/g, ""); if (d.startsWith("00")) d = d.slice(2); if (d.startsWith("0")) d = "20" + d.slice(1); return d; };
+    const q = v => JSON.stringify(v);   // نص بين علامتي تنصيص، مع حماية الرموز
+    const list = v => "[" + v.map(q).join(", ") + "]";
+
     document.getElementById("printer-form").addEventListener("submit", e => {
       e.preventDefault();
-      if (!checked('#pr-svcs input').length) { alert("اختر نوع طباعة واحد على الأقل."); return; }
+      const svcs = checked("#pr-svcs input"), extras = checked("#pr-extras input");
+      if (!svcs.length) { alert("اختر نوع طباعة واحد على الأقل."); return; }
+      const phones = val("pr-phones").split(/[,،]/).map(x => x.trim()).filter(Boolean);
+      const fields = [
+        `name: ${q(val("pr-name"))}`, `city: ${q(val("pr-city"))}`, `area: ${q(val("pr-area"))}`, `address: ${q(val("pr-address"))}`,
+        val("pr-landmark") && `landmark: ${q(val("pr-landmark"))}`,
+        `whatsapp: ${q(intl(val("pr-phone")))}`,
+        phones.length && `phones: ${list(phones)}`,
+        val("pr-hours") && `hours: ${q(val("pr-hours"))}`,
+        val("pr-map") && `mapUrl: ${q(val("pr-map"))}`,
+        `services: ${list(svcs)}`,
+        extras.length && `extras: ${list(extras)}`,
+        val("pr-max") && `maxSize: ${q(val("pr-max"))}`,
+        val("pr-min") && `minOrder: ${q(val("pr-min"))}`,
+        val("pr-files") && `files: ${q(val("pr-files"))}`,
+        val("pr-note") && `note: ${q(val("pr-note"))}`
+      ].filter(Boolean);
+      const code = "{\n  " + fields.join(",\n  ") + "\n},";
       window.open(waLink(["تسجيل مطبعة جديد (دليل المطابع)",
-        `اسم المطبعة: ${val("pr-name")}`, `المسؤول: ${val("pr-owner")}`,
-        `واتساب: ${val("pr-phone")}`, `أرقام أخرى: ${val("pr-phones") || "-"}`,
-        `المحافظة: ${val("pr-city")}`, `المنطقة: ${val("pr-area")}`, `العنوان: ${val("pr-address")}`,
-        `علامة مميزة: ${val("pr-landmark") || "-"}`, `الخريطة: ${val("pr-map") || "-"}`, `مواعيد العمل: ${val("pr-hours") || "-"}`,
-        `الأنواع: ${checked("#pr-svcs input").join("، ")}`, `خدمات إضافية: ${checked("#pr-extras input").join("، ") || "-"}`,
-        `أكبر مقاس: ${val("pr-max") || "-"}`, `الحد الأدنى: ${val("pr-min") || "-"}`, `الملفات: ${val("pr-files") || "-"}`,
-        `نبذة: ${val("pr-note") || "-"}`, "الموافقة على النشر: نعم"].join("\n")), "_blank", "noopener");
+        `المسؤول: ${val("pr-owner")}`, "الموافقة على النشر: نعم", "",
+        "الكود جاهز، انسخه في PRINTERS بعد المراجعة:", "```" + code + "```"].join("\n")), "_blank", "noopener");
     });
     document.getElementById("need-form").addEventListener("submit", e => {
       e.preventDefault();

@@ -211,4 +211,52 @@ a{color:inherit}
     height: 30px;
     margin-bottom: 10px;
 }
+
+/* تحسين موحّد لكل صفحات MKM Group */
+.section{padding:4rem 0}
+.section > .container > h2{position:relative;display:inline-block;margin-bottom:.85rem}
+.section > .container > h2::after{content:"";display:block;width:3.5rem;height:3px;margin-top:.45rem;background:var(--gold);border-radius:999px}
+.section.alt{background:linear-gradient(180deg,var(--paper) 0%,#fff 100%)}
+.hero:not(.hero-sm){padding:5rem 0 4.5rem}
+.hero h1{letter-spacing:-.02em}
+.hero .btn-outline-light{border-color:rgba(255,255,255,.55)}
+.hero .btn-outline-light:hover{background:#fff;color:var(--ink)}
+
+.form-box{box-shadow:0 10px 26px rgba(18,26,38,.06)}
+.form-box .form-label{font-weight:700;color:var(--ink)}
+.form-control,.form-select{min-height:46px;border-color:#d6d1c6}
+.form-control:focus,.form-select:focus{border-color:var(--gold);box-shadow:0 0 0 .2rem rgba(201,162,39,.16)}
+.form-box textarea.form-control{min-height:110px}
+
+.dept:not(.featured){background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.15rem 1.35rem;margin:.7rem 0;box-shadow:0 6px 18px rgba(18,26,38,.04);transition:transform .2s ease,border-color .2s ease,box-shadow .2s ease}
+.dept:not(.featured):hover{transform:translateY(-2px);border-color:var(--gold);box-shadow:0 12px 24px rgba(18,26,38,.08)}
+.dept:not(.featured) h3{color:var(--ink)}
+
+.project,.gold-card{box-shadow:0 10px 24px rgba(18,26,38,.07);transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease}
+.project:hover,.gold-card:hover{transform:translateY(-4px);box-shadow:0 16px 30px rgba(18,26,38,.12);border-color:var(--gold)}
+.project-body{padding:1.35rem}
+.project-type{display:inline-block;background:var(--paper);border-radius:999px;padding:.2rem .65rem}
+
+.course-list .accordion-item{overflow:hidden;border:1px solid var(--line);border-radius:var(--radius);margin-bottom:.65rem;background:#fff}
+.course-list .accordion-item:last-child{border-bottom:1px solid var(--line)}
+.course-list .accordion-button{padding:1rem 1.1rem}
+.course-list .accordion-body{padding:0 1.1rem 1.1rem}
+.player{box-shadow:0 10px 24px rgba(18,26,38,.12)}
+.lesson-list li{padding-inline:1rem}
+
+.contact-list{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:0 1.25rem;box-shadow:0 10px 24px rgba(18,26,38,.06)}
+.contact-list li{padding:1.1rem 0}
+.contact-list strong{color:var(--gold-deep)}
+
+.vendors span{background:#fff;transition:background .2s ease,border-color .2s ease}
+.vendors span:hover{background:#fff7d8;border-color:var(--gold)}
+.modal-content{border:1px solid var(--gold);border-radius:var(--radius);overflow:hidden}
+.modal-header{background:var(--ink);color:#fff;border-bottom-color:var(--ink-2)}
+.modal-body{background:#fff}
+
+@media(max-width:767px){
+  .section{padding:3rem 0}
+  .hero:not(.hero-sm){padding:3.5rem 0 3rem}
+  .section > .container > h2{font-size:1.65rem}
+  .dept:not(.featured){padding:1rem}
 }

@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>سجّل مطبعتك مجاناً | MKM Group</title>
+  <meta name="description" content="سجّل مطبعتك مجاناً في دليل المطابع من MKM Group، وخلّي المصممين يوصلولك بعنوانك وأرقامك وخدماتك.">
+  <meta property="og:title" content="سجّل مطبعتك مجاناً | MKM Group">
+  <meta property="og:locale" content="ar_EG">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;700&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.rtl.min.css" rel="stylesheet">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <meta name="theme-color" content="#121a26">
+  <link href="assets/css/style.css" rel="stylesheet">
+</head>
+<body>
+  <div data-include="header"></div>
+
+  <main>
+    <section class="hero hero-sm">
+      <div class="container hero-flex">
+        <div class="hero-text">
+          <h1>سجّل مطبعتك مجاناً</h1>
+          <p>خلّي المصممين يوصلولك بعنوانك وأرقامك وخدماتك. التسجيل مجاني.</p>
+          <a class="btn btn-outline-light mt-2" href="design.html#printers-directory">شوف دليل المطابع</a>
+        </div>
+        <img class="hero-emblem" src="assets/images/design.svg" alt="تسجيل مطبعة" width="170" height="170">
+      </div>
+      <div class="strand" aria-hidden="true"></div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="row g-3 mb-5">
+          <div class="col-md-4"><div class="form-box h-100"><h3 class="h5 fw-bold">1. املأ البيانات</h3><p class="mb-0 lead-sm">اسم المطبعة وعنوانها وأرقامها وخدماتها.</p></div></div>
+          <div class="col-md-4"><div class="form-box h-100"><h3 class="h5 fw-bold">2. بنراجعها</h3><p class="mb-0 lead-sm">بنراجع البيانات وممكن نتواصل معاك للتأكد.</p></div></div>
+          <div class="col-md-4"><div class="form-box h-100"><h3 class="h5 fw-bold">3. تظهر في الدليل</h3><p class="mb-0 lead-sm">بعد المراجعة بتظهر مطبعتك للمصممين.</p></div></div>
+        </div>
+
+        <div class="row justify-content-center">
+          <div class="col-lg-8">
+
+            <!-- نموذج جوجل (يظهر لما تحط الرابط في GOOGLE_FORM_EMBED_URL) -->
+            <div id="gform-box" hidden>
+              <iframe id="gform" title="نموذج تسجيل مطبعة" style="width:100%;height:1500px;border:0" loading="lazy">جاري التحميل...</iframe>
+              <p class="lead-sm mt-2"><a id="gform-link" href="#" target="_blank" rel="noopener">لو النموذج مش ظاهر، افتحه في صفحة كاملة</a></p>
+            </div>
+
+            <!-- النموذج البديل: يرسل الكود جاهز على واتساب -->
+            <form id="printer-form" class="form-box">
+              <h2 class="h4 mb-1">بيانات المطبعة</h2>
+              <p class="lead-sm">كل ما البيانات أكمل، ظهور مطبعتك أقوى. الحقول اللي عليها * إجبارية.</p>
+              <div class="row g-3 mb-3">
+                <div class="col-md-6"><label class="form-label" for="pr-name">اسم المطبعة *</label><input class="form-control" id="pr-name" required></div>
+                <div class="col-md-6"><label class="form-label" for="pr-owner">اسم المسؤول *</label><input class="form-control" id="pr-owner" required></div>
+                <div class="col-md-6"><label class="form-label" for="pr-phone">رقم واتساب *</label><input class="form-control" id="pr-phone" dir="ltr" inputmode="tel" placeholder="01XXXXXXXXX" required></div>
+                <div class="col-md-6"><label class="form-label" for="pr-phones">أرقام تليفون أخرى</label><input class="form-control" id="pr-phones" dir="ltr" placeholder="افصل بين الأرقام بفاصلة"></div>
+                <div class="col-md-6"><label class="form-label" for="pr-city">المحافظة *</label><input class="form-control" id="pr-city" required></div>
+                <div class="col-md-6"><label class="form-label" for="pr-area">المنطقة / الحي *</label><input class="form-control" id="pr-area" required></div>
+                <div class="col-12"><label class="form-label" for="pr-address">العنوان بالتفصيل *</label><input class="form-control" id="pr-address" required placeholder="الشارع، رقم المحل، الدور"></div>
+                <div class="col-md-6"><label class="form-label" for="pr-landmark">علامة مميزة</label><input class="form-control" id="pr-landmark" placeholder="بجوار..."></div>
+                <div class="col-md-6"><label class="form-label" for="pr-map">رابط الموقع على خرائط جوجل</label><input class="form-control" id="pr-map" dir="ltr" placeholder="https://maps.google.com/..."></div>
+                <div class="col-12"><label class="form-label" for="pr-hours">مواعيد العمل</label><input class="form-control" id="pr-hours" placeholder="مثال: من السبت للخميس، 10 ص - 9 م"></div>
+              </div>
+              <div class="mb-2"><label class="form-label d-block">أنواع الطباعة المتاحة *</label><div id="pr-svcs" class="d-flex flex-wrap gap-3"></div></div>
+              <div class="mb-3"><label class="form-label d-block">خدمات إضافية</label><div id="pr-extras" class="d-flex flex-wrap gap-3"></div></div>
+              <div class="row g-3 mb-3">
+                <div class="col-md-6"><label class="form-label" for="pr-max">أكبر مقاس طباعة</label><input class="form-control" id="pr-max" placeholder="مثال: 100×70 سم"></div>
+                <div class="col-md-6"><label class="form-label" for="pr-min">الحد الأدنى للطلب</label><input class="form-control" id="pr-min" placeholder="مثال: 100 كارت"></div>
+                <div class="col-12"><label class="form-label" for="pr-files">صيغ الملفات المقبولة</label><input class="form-control" id="pr-files" placeholder="مثال: PDF, AI, PSD, CDR"></div>
+                <div class="col-12"><label class="form-label" for="pr-note">نبذة عن المطبعة</label><textarea class="form-control" id="pr-note" rows="3"></textarea></div>
+              </div>
+              <div class="form-check mb-3">
+                <input class="form-check-input" type="checkbox" id="pr-consent" required>
+                <label class="form-check-label" for="pr-consent">أقرّ بصحة البيانات، وأوافق على نشرها (الاسم والعنوان وأرقام التليفون والخدمات) في الدليل، وأفهم أن MKM Group وسيط معلومات فقط.</label>
+              </div>
+              <button class="btn btn-mkm w-100" type="submit">أرسل التسجيل عبر واتساب</button>
+            </form>
+
+            <div class="form-box mt-4" role="note" aria-label="إخلاء مسؤولية">
+          <h3 class="h6 fw-bold mb-2">إخلاء مسؤولية</h3>
+          <p class="lead-sm mb-2">دليل المطابع خدمة مجانية بتعرض بيانات المطابع (العنوان وأرقام التواصل والخدمات) زي ما سجّلها أصحابها، وهدفها تسهيل التواصل بين المصممين والمطابع. بنراجع البيانات قدر الإمكان، لكن مش بنضمن دقتها أو استمرار صحتها.</p>
+          <p class="lead-sm mb-2">MKM Group وسيط معلومات فقط، وليست طرفاً في أي اتفاق أو تعامل بين المصمم والمطبعة، ومش مسؤولة عن جودة الطباعة أو أخطائها، ولا الأسعار أو مواعيد التسليم، ولا أي خلاف أو خسارة تنتج عن التعامل بينهم.</p>
+          <p class="lead-sm mb-0">ننصحك تراجع العينة وتتفق على السعر والمواصفات وموعد التسليم كتابةً مع المطبعة قبل بدء الطباعة.</p>
+        </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div data-include="footer"></div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/js/main.js"></script>
+  <script>
+    // الصق هنا رابط نموذج جوجل لما تجهّزه (الخطوات في الشرح). سيبهم فاضيين لحد ما تجهّزه.
+    const GOOGLE_FORM_EMBED_URL = "";   // الرابط اللي بينتهي بـ ?embedded=true
+    const GOOGLE_FORM_URL = "";         // رابط النموذج العادي (viewform)
+
+    const PRINTER_SERVICES = ["طباعة ديجيتال", "أوفست", "سيلك سكرين", "لافتات وفليكس", "طباعة على التيشيرتات (DTF)", "طباعة على الأكواب والهدايا", "ستيكرات وقص", "كروت وبروشورات", "كتب وكتالوجات وتجليد", "تغليف وعلب", "طباعة UV"];
+    const PRINTER_EXTRAS = ["توصيل", "تصميم داخل المطبعة", "تنفيذ مستعجل", "استلام الملفات أونلاين"];
+
+    if (GOOGLE_FORM_EMBED_URL) {
+      document.getElementById("gform").src = GOOGLE_FORM_EMBED_URL;
+      document.getElementById("gform-link").href = GOOGLE_FORM_URL || GOOGLE_FORM_EMBED_URL.replace("?embedded=true", "");
+      document.getElementById("gform-box").hidden = false;
+      document.getElementById("printer-form").hidden = true;
+    }
+
+    const esc = s => String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+    const checkbox = (name, v, i) => '<div class="form-check"><input class="form-check-input" type="checkbox" name="' + name + '" value="' + esc(v) + '" id="' + name + '-' + i + '"><label class="form-check-label" for="' + name + '-' + i + '">' + esc(v) + '</label></div>';
+    PRINTER_SERVICES.forEach((x, i) => document.getElementById("pr-svcs").insertAdjacentHTML("beforeend", checkbox("svc", x, i)));
+    PRINTER_EXTRAS.forEach((x, i) => document.getElementById("pr-extras").insertAdjacentHTML("beforeend", checkbox("extra", x, i)));
+
+    const val = id => document.getElementById(id).value.trim();
+    const checked = sel => [...document.querySelectorAll(sel + ":checked")].map(i => i.value);
+    const intl = n => { let d = String(n).replace(/\D/g, ""); if (d.startsWith("00")) d = d.slice(2); if (d.startsWith("0")) d = "20" + d.slice(1); return d; };
+    const q = v => JSON.stringify(v);
+    const list = v => "[" + v.map(q).join(", ") + "]";
+
+    document.getElementById("printer-form").addEventListener("submit", e => {
+      e.preventDefault();
+      const svcs = checked("#pr-svcs input"), extras = checked("#pr-extras input");
+      if (!svcs.length) { alert("اختر نوع طباعة واحد على الأقل."); return; }
+      const phones = val("pr-phones").split(/[,،]/).map(x => x.trim()).filter(Boolean);
+      const fields = [
+        "name: " + q(val("pr-name")), "city: " + q(val("pr-city")), "area: " + q(val("pr-area")), "address: " + q(val("pr-address")),
+        val("pr-landmark") && "landmark: " + q(val("pr-landmark")),
+        "whatsapp: " + q(intl(val("pr-phone"))),
+        phones.length && "phones: " + list(phones),
+        val("pr-hours") && "hours: " + q(val("pr-hours")),
+        val("pr-map") && "mapUrl: " + q(val("pr-map")),
+        "services: " + list(svcs),
+        extras.length && "extras: " + list(extras),
+        val("pr-max") && "maxSize: " + q(val("pr-max")),
+        val("pr-min") && "minOrder: " + q(val("pr-min")),
+        val("pr-files") && "files: " + q(val("pr-files")),
+        val("pr-note") && "note: " + q(val("pr-note"))
+      ].filter(Boolean);
+      const code = "{\n  " + fields.join(",\n  ") + "\n},";
+      window.open(waLink(["تسجيل مطبعة جديد (دليل المطابع)", "المسؤول: " + val("pr-owner"), "الموافقة على النشر: نعم", "",
+        "الكود جاهز، انسخه في PRINTERS بعد المراجعة:", "```" + code + "```"].join("\n")), "_blank", "noopener");
+    });
+  </script>
+</body>
+</html>

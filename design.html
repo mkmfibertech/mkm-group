@@ -164,6 +164,40 @@
       </div>
     </section>
 
+    <section class="section design-examples" id="examples">
+      <div class="container">
+        <span class="section-kicker">أمثلة تفاعلية</span>
+        <h2>شوف شكل الفكرة قبل ما تبدأ</h2>
+        <p class="lead-sm mb-4">نماذج توضيحية تساعدك تختار الاتجاه المناسب لمشروعك. كل نموذج قابل للتخصيص حسب نشاطك.</p>
+        <div class="example-tabs" role="tablist" aria-label="تصنيفات الأمثلة">
+          <button class="example-tab is-active" type="button" data-example-filter="all">الكل</button>
+          <button class="example-tab" type="button" data-example-filter="brand">هوية ومطبوعات</button>
+          <button class="example-tab" type="button" data-example-filter="web">مواقع</button>
+          <button class="example-tab" type="button" data-example-filter="app">تطبيقات وأنظمة</button>
+        </div>
+        <div class="row g-3" id="interactive-examples">
+          <div class="col-md-6 col-lg-4 example-item" data-example-type="brand">
+            <article class="example-card"><div class="example-visual visual-brand"><span class="visual-mark">M</span><span class="visual-line"></span><small>هوية بصرية</small></div><div class="example-body"><span class="project-type">هوية ومطبوعات</span><h3>هوية محل أو شركة</h3><p>لوجو، ألوان، كروت، فلايرز وملفات جاهزة للطباعة.</p><button class="btn btn-sm btn-mkm example-request" type="button" data-example-kind="لوجو وهوية بصرية">اطلب نفس المسار</button></div></article>
+          </div>
+          <div class="col-md-6 col-lg-4 example-item" data-example-type="brand">
+            <article class="example-card"><div class="example-visual visual-print"><div class="print-sheet"></div><div class="print-card"></div><small>تطبيقات مطبوعة</small></div><div class="example-body"><span class="project-type">هوية ومطبوعات</span><h3>حزمة مطبوعات متكاملة</h3><p>تصميم موحد للكارت والبروشور واللافتة بنفس الهوية.</p><button class="btn btn-sm btn-mkm example-request" type="button" data-example-kind="مطبوعات (كروت، بروشورات، لافتات)">اطلب نفس المسار</button></div></article>
+          </div>
+          <div class="col-md-6 col-lg-4 example-item" data-example-type="web">
+            <article class="example-card"><div class="example-visual visual-browser"><span></span><span></span><span></span><div class="browser-content"></div><small>موقع تعريفي</small></div><div class="example-body"><span class="project-type">مواقع</span><h3>موقع شركة أو خدمة</h3><p>صفحة مرتبة تعرض خدماتك وتحوّل الزائر إلى عميل.</p><button class="btn btn-sm btn-mkm example-request" type="button" data-example-kind="موقع إلكتروني">اطلب موقعًا مشابهًا</button></div></article>
+          </div>
+          <div class="col-md-6 col-lg-4 example-item" data-example-type="web">
+            <article class="example-card"><div class="example-visual visual-store"><div class="store-top"></div><div class="store-card"></div><div class="store-card"></div><small>متجر إلكتروني</small></div><div class="example-body"><span class="project-type">مواقع</span><h3>متجر أو صفحة بيع</h3><p>عرض المنتجات بوضوح مع تجربة مناسبة للموبايل.</p><button class="btn btn-sm btn-mkm example-request" type="button" data-example-kind="موقع إلكتروني">اطلب متجرًا</button></div></article>
+          </div>
+          <div class="col-md-6 col-lg-4 example-item" data-example-type="app">
+            <article class="example-card"><div class="example-visual visual-dashboard"><div class="dash-side"></div><div class="dash-main"><i></i><i></i><i></i></div><small>لوحة تحكم</small></div><div class="example-body"><span class="project-type">تطبيقات وأنظمة</span><h3>نظام إدارة للنشاط</h3><p>متابعة العملاء والطلبات والمخزون في شاشة واضحة.</p><button class="btn btn-sm btn-mkm example-request" type="button" data-example-kind="تطبيق أو برنامج">اطلب نظامًا</button></div></article>
+          </div>
+          <div class="col-md-6 col-lg-4 example-item" data-example-type="app">
+            <article class="example-card"><div class="example-visual visual-mobile"><div class="mobile-screen"><b></b><i></i><i></i><i></i></div><small>تطبيق موبايل</small></div><div class="example-body"><span class="project-type">تطبيقات وأنظمة</span><h3>تطبيق حسب احتياجك</h3><p>تجربة بسيطة للمستخدم مع شاشات مصممة لنشاطك.</p><button class="btn btn-sm btn-mkm example-request" type="button" data-example-kind="تطبيق أو برنامج">اطلب تطبيقًا</button></div></article>
+          </div>
+        </div>
+      </div>
+    </section>
+
     <section class="section">
       <div class="container">
         <span class="section-kicker">نماذج مختارة</span>
@@ -253,6 +287,21 @@
     }
     document.querySelectorAll("[data-kind]").forEach(a => a.addEventListener("click", () => {
       document.getElementById("kind").value = a.dataset.kind;
+    }));
+    const exampleTabs = document.querySelectorAll("[data-example-filter]");
+    const exampleItems = document.querySelectorAll(".example-item");
+    exampleTabs.forEach(tab => tab.addEventListener("click", () => {
+      const filter = tab.dataset.exampleFilter;
+      exampleTabs.forEach(item => item.classList.toggle("is-active", item === tab));
+      exampleItems.forEach(item => {
+        const visible = filter === "all" || item.dataset.exampleType === filter;
+        item.hidden = !visible;
+      });
+    }));
+    document.querySelectorAll(".example-request").forEach(button => button.addEventListener("click", () => {
+      document.getElementById("kind").value = button.dataset.exampleKind;
+      document.getElementById("design-request").scrollIntoView({ behavior: "smooth", block: "start" });
+      document.getElementById("name").focus({ preventScroll: true });
     }));
     document.getElementById("design-form").addEventListener("submit", e => {
       e.preventDefault();

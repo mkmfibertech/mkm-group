@@ -96,8 +96,8 @@
   <script src="assets/js/main.js"></script>
   <script>
     // الصق هنا رابط نموذج جوجل لما تجهّزه (الخطوات في الشرح). سيبهم فاضيين لحد ما تجهّزه.
-    const GOOGLE_FORM_EMBED_URL = "";   // الرابط اللي بينتهي بـ ?embedded=true
-    const GOOGLE_FORM_URL = "";         // رابط النموذج العادي (viewform)
+    const GOOGLE_FORM_EMBED_URL = "https://docs.google.com/forms/d/e/1FAIpQLSd0nPKOFFB3yXcZSAUNxJesVyo5GAJOe_zRJp5zHRj-4CNAGA/viewform?embedded=true";   // الرابط اللي بينتهي بـ ?embedded=true
+    const GOOGLE_FORM_URL = "https://docs.google.com/forms/d/e/1FAIpQLSd0nPKOFFB3yXcZSAUNxJesVyo5GAJOe_zRJp5zHRj-4CNAGA/viewform";         // رابط النموذج العادي (viewform)
 
     const PRINTER_SERVICES = ["طباعة ديجيتال", "أوفست", "سيلك سكرين", "لافتات وفليكس", "طباعة على التيشيرتات (DTF)", "طباعة على الأكواب والهدايا", "ستيكرات وقص", "كروت وبروشورات", "كتب وكتالوجات وتجليد", "تغليف وعلب", "طباعة UV"];
     const PRINTER_EXTRAS = ["توصيل", "تصميم داخل المطبعة", "تنفيذ مستعجل", "استلام الملفات أونلاين"];
@@ -142,18 +142,6 @@
       const code = "{\n  " + fields.join(",\n  ") + "\n},";
       window.open(waLink(["تسجيل مطبعة جديد (دليل المطابع)", "المسؤول: " + val("pr-owner"), "الموافقة على النشر: نعم", "",
         "الكود جاهز، انسخه في PRINTERS بعد المراجعة:", "```" + code + "```"].join("\n")), "_blank", "noopener");
-      {
-  name: "one minute",
-  city: "القاهره",
-  area: "حمامات القبة",
-  address: "١٩ ميدان, Abd El-Galeel، حمامات القبة, Cairo Governorate",
-  whatsapp: "201069606602",
-  phones: ["01152099055"],
-  hours: "12ص حتي 9 م",
-  mapUrl: "https://maps.app.goo.gl/8UhAwwgNasapBGWFA",
-  services: ["طباعة ديجيتال"],
-  extras: ["استلام الملفات أونلاين"]
-},
     });
   </script>
 </body>

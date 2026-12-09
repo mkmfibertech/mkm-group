@@ -537,3 +537,68 @@ a{color:inherit}
 .design-page .visual-dashboard { background:#f1f5fb;display:flex;padding:18px;gap:14px; }.design-page .visual-dashboard::before { display:none; }.design-page .dash-side { width:28%;border-radius:8px;background:var(--design-navy); }.design-page .dash-main { flex:1;display:grid;grid-template-columns:repeat(3,1fr);gap:8px;align-content:start; }.design-page .dash-main i { height:45px;border-radius:7px;background:#fff;border:2px solid var(--design-aqua); }.design-page .dash-main i:nth-child(2) { border-color:var(--design-gold); }.design-page .dash-main i:nth-child(3) { border-color:var(--design-navy); }
 .design-page .visual-mobile { display:grid;place-items:center;background:linear-gradient(145deg,#dff8fa,#fff8d9); }.design-page .visual-mobile::before { display:none; }.design-page .mobile-screen { width:92px;height:145px;border:5px solid var(--design-navy);border-radius:17px;background:#fff;padding:22px 10px 10px;display:grid;gap:7px;position:relative; }.design-page .mobile-screen::before { content:"";position:absolute;top:8px;inset-inline:35px;height:4px;border-radius:4px;background:var(--design-aqua); }.design-page .mobile-screen b,.design-page .mobile-screen i { display:block;border-radius:5px;background:var(--design-aqua-soft);border-inline-start:4px solid var(--design-aqua); }.design-page .mobile-screen b { height:30px;background:var(--design-navy);border:0; }.design-page .mobile-screen i:nth-child(3) { border-color:var(--design-gold); }.design-page .mobile-screen i:nth-child(4) { border-color:var(--design-navy); }
 @media(max-width:575px){ .design-page .example-tabs { gap:.4rem; }.design-page .example-tab { flex:1 1 auto;font-size:.9rem;padding:.5rem .7rem; }.design-page .example-body p { min-height:0; } }
+
+/* MKM Group global palette: shared by all pages */
+:root {
+  --ink:#101a38;
+  --ink-2:#1b2d5d;
+  --paper:#faf8f1;
+  --line:#d8e7e3;
+  --text:#182238;
+  --gold:#d4a72c;
+  --gold-deep:#8a6d0b;
+  --aqua:#00b8d4;
+  --aqua-soft:#e0f8fb;
+  --yellow-soft:#fff8d9;
+  --radius:12px;
+}
+
+body { background:var(--paper);color:var(--text); }
+.site-header {
+  background:var(--ink)!important;
+  border-bottom:1px solid var(--aqua)!important;
+}
+.site-header .brand,
+.site-header .nav-link { color:#f8fbff!important; }
+.site-header .brand span,
+.site-header .nav-link:hover,
+.site-header .nav-link.active { color:var(--aqua)!important; }
+.site-header .nav-link::after { background:var(--aqua)!important; }
+.site-header .btn-mkm { background:var(--gold)!important;color:var(--ink)!important; }
+.site-header .btn-mkm:hover { background:var(--aqua)!important;color:#fff!important; }
+.navbar-toggler { border-color:var(--aqua)!important; }
+.navbar-toggler-icon { filter:brightness(0) invert(1); }
+
+.hero {
+  background:
+    radial-gradient(circle at 12% 18%,rgba(0,184,212,.22),transparent 18rem),
+    linear-gradient(135deg,#080f27,var(--ink));
+}
+.hero p { color:#d7e5ef; }
+.strand { background:rgba(0,184,212,.45); }
+.strand::after { background:linear-gradient(90deg,transparent,var(--gold-light,#f0c85a),transparent); }
+.section.alt { background:linear-gradient(180deg,var(--aqua-soft) 0%,var(--paper) 100%); }
+.section > .container > h2::after { background:var(--aqua); }
+
+.btn-signal { background:var(--gold);color:var(--ink); }
+.btn-signal:hover { background:#f0c85a;color:var(--ink); }
+.btn-mkm { background:var(--ink); }
+.btn-mkm:hover { background:var(--aqua);color:#fff; }
+.form-control:focus,.form-select:focus { border-color:var(--aqua);box-shadow:0 0 0 .2rem rgba(0,184,212,.16); }
+
+.dept:not(.featured),.form-box,.plan,.project,.step-card,.contact-list,.course-list .accordion-item {
+  border-color:var(--line);
+}
+.dept:not(.featured):hover,.plan:hover,.project:hover { border-color:var(--aqua); }
+.dept:not(.featured):hover h3,.project-body a,.project-type { color:var(--aqua); }
+.dept.featured,.plan-main { background:linear-gradient(135deg,var(--ink),#1d3264); }
+.badge-free { background:#f6d85f;color:var(--ink); }
+.vendors span:hover,.check-chip:has(input:checked) { background:var(--yellow-soft);border-color:var(--gold); }
+.cat-title { color:var(--gold-deep); }
+.site-footer { background:var(--ink); }
+.site-footer a:hover { color:var(--aqua); }
+.site-footer .brand span { color:var(--gold); }
+
+@media(max-width:1199px) {
+  .navbar-nav .nav-link { border-top-color:var(--ink-2)!important; }
+}

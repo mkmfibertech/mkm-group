@@ -38,23 +38,41 @@
             </ul>
           </div>
           <div class="col-lg-7">
-            <h2>أرسل رسالة</h2>
-            <p class="lead-sm">اكتب رسالتك وهتفتح معاك واتساب برسالة جاهزة.</p>
-            <form id="contact-form" class="form-box">
+            <span class="section-kicker">طلب عرض سعر</span>
+            <h2>خلّينا نفهم احتياجك</h2>
+            <p class="lead-sm">اختَر الخدمة وأكمل التفاصيل الأساسية، وسيظهر لك ملخص جاهز للإرسال على واتساب.</p>
+            <form id="contact-form" class="form-box quote-form">
+              <div class="quote-progress" aria-hidden="true"><span class="is-active"></span><span></span><span></span></div>
               <div class="mb-3"><label class="form-label" for="name">الاسم</label>
-                <input class="form-control" id="name" name="name" required></div>
-              <div class="mb-3"><label class="form-label" for="topic">الموضوع</label>
+                <input class="form-control" id="name" name="name" placeholder="اكتب اسمك" required></div>
+              <div class="mb-3"><label class="form-label" for="topic">الخدمة المطلوبة</label>
                 <select class="form-select" id="topic" name="topic" required>
-                  <option>التعليم المجاني</option>
-                  <option>التصميم والبرمجة</option>
-                  <option>التوريدات والعقود</option>
-                  <option>IT وعقود الصيانة</option>
-                  <option>أخرى</option>
+                  <option value="">اختر الخدمة</option>
+                  <option value="التعليم المجاني">التعليم المجاني</option>
+                  <option value="التصميم والبرمجة">التصميم والبرمجة</option>
+                  <option value="التوريدات والعقود">التوريدات والعقود</option>
+                  <option value="IT وعقود الصيانة">IT وعقود الصيانة</option>
                 </select></div>
-              <div class="mb-3"><label class="form-label" for="message">رسالتك</label>
-                <textarea class="form-control" id="message" name="message" rows="4" required></textarea></div>
-              <button class="btn btn-mkm w-100" type="submit">أرسل عبر واتساب</button>
+              <div class="quote-extra" id="quote-extra" hidden>
+                <div class="mb-3" id="quote-type-wrap"><label class="form-label" for="quote-type">نوع الطلب</label>
+                  <select class="form-select" id="quote-type" name="quoteType"></select></div>
+                <div class="row g-3">
+                  <div class="col-md-6"><label class="form-label" for="quote-place">المدينة / المنطقة</label><input class="form-control" id="quote-place" name="place" placeholder="مثال: القاهرة"></div>
+                  <div class="col-md-6"><label class="form-label" for="quote-scale">حجم الطلب</label><select class="form-select" id="quote-scale" name="scale"><option value="صغير">صغير</option><option value="متوسط">متوسط</option><option value="كبير">كبير</option><option value="غير محدد">غير محدد</option></select></div>
+                </div>
+              </div>
+              <div class="mb-3"><label class="form-label" for="message">تفاصيل إضافية</label>
+                <textarea class="form-control" id="message" name="message" rows="3" placeholder="اكتب المطلوب أو الموعد المتوقع"></textarea></div>
+              <button class="btn btn-mkm w-100" type="submit">راجع الطلب وأرسله عبر واتساب</button>
             </form>
+          </div>
+          <div class="col-lg-4">
+            <aside class="quote-summary" id="quote-summary" aria-live="polite">
+              <span class="summary-label">ملخص الطلب</span>
+              <h3 id="summary-title">لم تختَر خدمة بعد</h3>
+              <ul id="summary-list"><li>اختَر الخدمة لبدء تجهيز العرض.</li></ul>
+              <p>السعر النهائي يتحدد بعد مراجعة التفاصيل أو المعاينة عند الحاجة.</p>
+            </aside>
           </div>
         </div>
       </div>
@@ -81,11 +99,45 @@
       show("c-area-row", "c-area", MKM.area);
       show("c-hours-row", "c-hours", MKM.hours);
     });
+    const topic = document.getElementById("topic");
+    const extra = document.getElementById("quote-extra");
+    const quoteType = document.getElementById("quote-type");
+    const place = document.getElementById("quote-place");
+    const scale = document.getElementById("quote-scale");
+    const message = document.getElementById("message");
+    const summaryTitle = document.getElementById("summary-title");
+    const summaryList = document.getElementById("summary-list");
+    const progress = [...document.querySelectorAll(".quote-progress span")];
+    const options = {
+      "التعليم المجاني": ["ثانوية عامة قسم البرمجة", "كورسات البيع أونلاين", "تعلم الفايبر والشبكات"],
+      "التصميم والبرمجة": ["موقع إلكتروني", "تطبيق أو برنامج", "لوجو وهوية بصرية", "مطبوعات وهوية"],
+      "التوريدات والعقود": ["فايبر وكابلات", "كاميرات وراكات", "مشروع تمديد أو صيانة"],
+      "IT وعقود الصيانة": ["تأسيس شبكة", "عقد صيانة", "Firewall وBackup", "إصلاح أجهزة"]
+    };
+    function updateQuote() {
+      const selected = topic.value;
+      const hasService = Boolean(selected);
+      extra.hidden = !hasService;
+      quoteType.innerHTML = (options[selected] || []).map(item => `<option value="${item}">${item}</option>`).join("");
+      summaryTitle.textContent = selected || "لم تختَر خدمة بعد";
+      progress.forEach((step, index) => step.classList.toggle("is-active", index < (hasService ? 2 : 1)));
+      const items = hasService ? [
+        ["نوع الطلب", quoteType.value || "حسب التفاصيل"],
+        ["المكان", place.value || "لم يُحدد بعد"],
+        ["الحجم", scale.value || "لم يُحدد بعد"]
+      ] : [["الخطوة الأولى", "اختَر الخدمة لبدء تجهيز العرض."]];
+      summaryList.innerHTML = items.map(([label, value]) => `<li><strong>${label}</strong><span>${value}</span></li>`).join("");
+    }
+    [topic, quoteType, place, scale, message].forEach(input => input.addEventListener("input", updateQuote));
+    topic.addEventListener("change", updateQuote);
+    updateQuote();
     document.getElementById("contact-form").addEventListener("submit", e => {
       e.preventDefault();
       const d = new FormData(e.target);
-      const msg = ["رسالة من موقع MKM Group", `الاسم: ${d.get("name")}`,
-        `الموضوع: ${d.get("topic")}`, `الرسالة: ${d.get("message")}`].join("\n");
+      const msg = ["طلب عرض سعر من موقع MKM Group", `الاسم: ${d.get("name")}`,
+        `الخدمة: ${d.get("topic")}`, `نوع الطلب: ${d.get("quoteType") || "-"}`,
+        `المكان: ${d.get("place") || "-"}`, `حجم الطلب: ${d.get("scale") || "-"}`,
+        `التفاصيل: ${d.get("message") || "-"}`].join("\n");
       window.open(waLink(msg), "_blank", "noopener");
     });
   </script>

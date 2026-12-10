@@ -740,3 +740,89 @@ body,
 .plan-main li { color:var(--offwhite)!important; }
 .design-page .visual-mark,
 .design-page .printers-modal .modal-title { color:var(--offwhite)!important; }
+
+
+/* ===== Compact internal heroes and centered mobile chrome ===== */
+.hero-sm:not(:has(.hero-trio)) {
+  padding:1.45rem 0 1.25rem;
+}
+.hero-sm:not(:has(.hero-trio)) .hero-flex {
+  padding-block:0!important;
+  min-height:132px;
+}
+
+/* Simple page heroes: title/description stay together and the action sits beside them. */
+.hero-sm > .container:not(.hero-flex):not(.trio-wrap) {
+  display:grid;
+  grid-template-columns:minmax(0,1fr) auto;
+  align-items:center;
+  column-gap:2rem;
+}
+.hero-sm > .container:not(.hero-flex):not(.trio-wrap) h1,
+.hero-sm > .container:not(.hero-flex):not(.trio-wrap) p {
+  grid-column:1;
+}
+.hero-sm > .container:not(.hero-flex):not(.trio-wrap) h1 { grid-row:1; margin-bottom:.2rem; }
+.hero-sm > .container:not(.hero-flex):not(.trio-wrap) p { grid-row:2; margin-bottom:0; }
+.hero-sm > .container:not(.hero-flex):not(.trio-wrap) > .btn {
+  grid-column:2;
+  grid-row:1 / span 2;
+  white-space:nowrap;
+  margin-top:0!important;
+}
+
+/* Hero text with an emblem: keep it compact and place actions beside the supporting copy. */
+.hero-sm .hero-text { max-width:820px; }
+.hero-sm .hero-text > .d-flex { margin-top:.55rem!important; }
+.hero-sm .hero-text > p { margin-bottom:.55rem; }
+
+@media(max-width:1199px) {
+  .site-header .navbar {
+    justify-content:center;
+    flex-direction:column;
+    text-align:center;
+  }
+  .site-header .navbar-brand { justify-content:center; }
+  .site-header .navbar-toggler { margin:.3rem auto 0; }
+  .site-header .navbar-collapse { width:100%; text-align:center; }
+  .site-header .navbar-nav { align-items:center; }
+  .site-header .navbar-nav .nav-link { text-align:center; }
+  .site-header .navbar-collapse > .btn { display:flex; width:max-content; margin:.8rem auto 0; }
+}
+
+@media(max-width:767px) {
+  .hero-sm:not(:has(.hero-trio)) { padding:1.8rem 0 1.55rem; }
+  .hero-sm > .container:not(.hero-flex):not(.trio-wrap) {
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    text-align:center;
+    gap:.25rem;
+  }
+  .hero-sm > .container:not(.hero-flex):not(.trio-wrap) h1,
+  .hero-sm > .container:not(.hero-flex):not(.trio-wrap) p,
+  .hero-sm > .container:not(.hero-flex):not(.trio-wrap) > .btn {
+    display:block;
+    width:auto;
+    margin-inline:auto;
+  }
+  .hero-sm > .container:not(.hero-flex):not(.trio-wrap) > .btn { margin-top:.65rem!important; }
+  .hero-sm .hero-flex {
+    flex-direction:column;
+    align-items:center;
+    text-align:center;
+    min-height:0;
+    gap:.8rem;
+  }
+  .hero-sm .hero-text { text-align:center; }
+  .hero-sm .hero-text > .d-flex { justify-content:center; }
+  .hero-pills { justify-content:center; }
+  .hero-emblem { margin-inline:auto; }
+
+  /* Center the design hero cards without changing their desktop composition. */
+  .design-page .hero-trio,
+  .design-page .trio-box { text-align:center; }
+  .design-page .trio-main,
+  .design-page .trio-mid { align-items:center; }
+  .design-page .design-hero-points { justify-content:center; }
+}

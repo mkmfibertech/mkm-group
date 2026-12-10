@@ -40,6 +40,10 @@ function initChrome() {
     a.href = waLink("مرحباً MKM Group، أريد الاستفسار.");
     a.target = "_blank"; a.rel = "noopener";
   });
+  // أي نص ظاهر يحتوي على كلمة واتساب يحصل على أيقونة موحّدة بجانبه.
+  document.querySelectorAll("a, button, strong, p, label, h1, h2, h3, h4, h5, h6").forEach(el => {
+    if (el.textContent.includes("واتساب")) el.classList.add("has-wa-icon");
+  });
   // السوشيال: يظهر فقط اللي له رابط
   const box = document.getElementById("social-links");
   if (box) {

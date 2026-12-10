@@ -226,7 +226,7 @@
                 </select></div>
               <div class="mb-3"><label class="form-label" for="details">وصف المشروع</label>
                 <textarea class="form-control" id="details" name="details" rows="3" placeholder="نشاطك، المطلوب، وأي مواعيد مهمة"></textarea></div>
-              <button class="btn btn-mkm w-100" type="submit">أرسل عبر واتساب</button>
+              <button class="btn btn-mkm w-100 wa-action" type="submit">أرسل عبر واتساب</button>
             </form>
           </div>
         </div>
@@ -366,7 +366,7 @@
         const phones = toList(p.phones).map(t => { const l = localPhone(t); return `<a href="tel:${esc(l)}" dir="ltr">${esc(l)}</a>`; }).join(" - ");
         const map = p.mapUrl && /^https:\/\//.test(p.mapUrl) ? `<a class="btn btn-outline-dark btn-sm" href="${esc(p.mapUrl)}" target="_blank" rel="noopener">الخريطة</a>` : "";
         const addr = [p.address, p.area].filter(Boolean).map(esc).join("، ") + (p.landmark ? " (" + esc(p.landmark) + ")" : "");
-        const waBtn = wa.length >= 11 ? `<a class="btn btn-mkm btn-sm" href="https://wa.me/${esc(wa)}?text=${msg}" target="_blank" rel="noopener">واتساب</a>` : "";
+        const waBtn = wa.length >= 11 ? `<a class="btn btn-mkm btn-sm wa-action" href="https://wa.me/${esc(wa)}?text=${msg}" target="_blank" rel="noopener">واتساب</a>` : "";
         return `<div class="col-md-6 col-lg-4"><div class="pr-item">
           <h3>${esc(p.name)}</h3>
           ${p.city ? `<span class="pr-city">${esc(p.city)}</span>` : ""}

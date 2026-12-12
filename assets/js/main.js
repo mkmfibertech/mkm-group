@@ -8,7 +8,7 @@ const MKM = {
   hours: "",                           // مثال: "السبت إلى الخميس، 10 ص – 8 م"
   social: {                            // اترك الفاضي فاضي — مش هيظهر. أضف الرابط لما الحساب يتحول
     facebook: "",
-    youtube: "",
+    youtube: "https://www.youtube.com/playlist?list=PLJh_0Jqq77XTOpfq7bsHRDPOwtChUurah",
     instagram: "",
     tiktok: ""
   }

@@ -49,7 +49,7 @@ function initChrome() {
   if (box) {
     const names = { facebook: "فيسبوك", youtube: "يوتيوب", instagram: "إنستجرام", tiktok: "تيك توك" };
     const items = Object.entries(MKM.social).filter(([, url]) => url);
-    box.innerHTML = items.map(([k, url]) => `<a href="${url}" target="_blank" rel="noopener">${names[k]}</a>`).join("");
+    box.innerHTML = items.map(([k, url]) => `<a href="${url}" target="_blank" rel="noopener" aria-label="${names[k]}" title="${names[k]}"><span class="social-icon social-icon-${k}" aria-hidden="true"></span></a>`).join("");
     box.hidden = items.length === 0;
   }
   const y = document.getElementById("year"); if (y) y.textContent = new Date().getFullYear();

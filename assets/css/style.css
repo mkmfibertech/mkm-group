@@ -1037,3 +1037,13 @@ body,
 .website-package-dark .package-number,.software-card-dark .package-number{background:var(--aqua)}
 .software-packages{background:var(--paper)!important}.software-card{min-height:250px}.software-card p{line-height:1.8}
 .package-note{font-size:.88rem;color:#52657a}
+
+/* Contrast fixes and website service-card color test */
+.plan-main{background:linear-gradient(145deg,#101a38,#1d3264)!important;color:#f7f5ef!important;border-color:#00b8d4!important}
+.plan-main .plan-tag h3,.plan-main .plan-sub,.plan-main li{color:#f7f5ef!important}
+.plan-main li::before{color:#f0c85a!important}
+.design-page .service-card-web{background:var(--design-aqua)!important;border-color:var(--design-aqua)!important;box-shadow:0 18px 38px rgba(0,184,212,.24)!important}
+.design-page .service-card-web h3,.design-page .service-card-web p,.design-page .service-card-web ul,.design-page .service-card-web li{color:var(--design-navy)!important}
+.design-page .service-card-web li::marker{color:var(--design-navy)!important}
+.design-page .service-card-web .btn-mkm{background:var(--design-navy)!important;color:var(--design-aqua)!important}
+.design-page .service-card-web .btn-mkm:hover{background:#fff!important;color:var(--design-navy)!important}

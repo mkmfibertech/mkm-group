@@ -7,10 +7,11 @@ const MKM = {
   area: "",                            // مثال: "القاهرة والجيزة" — يظهر في صفحة اتصل بنا لو اتكتب
   hours: "",                           // مثال: "السبت إلى الخميس، 10 ص – 8 م"
   social: {                            // اترك الفاضي فاضي — مش هيظهر. أضف الرابط لما الحساب يتحول
-    facebook: "",
-    youtube: "https://www.youtube.com/playlist?list=PLJh_0Jqq77XTOpfq7bsHRDPOwtChUurah",
-    instagram: "",
-    tiktok: ""
+    facebook: "https://www.facebook.com/mkmfibertechno",
+    youtube: "https://www.youtube.com/@mkmfibertechno",
+    instagram: "https://www.instagram.com/mkmfibertechno",
+    tiktok: "https://www.tiktok.com/@mkmfibertechno",
+    kwai: "https://www.kwai.com/@mkmfibertechno"
   }
 };
 
@@ -47,7 +48,7 @@ function initChrome() {
   // السوشيال: يظهر فقط اللي له رابط
   const box = document.getElementById("social-links");
   if (box) {
-    const names = { facebook: "فيسبوك", youtube: "يوتيوب", instagram: "إنستجرام", tiktok: "تيك توك" };
+    const names = { facebook: "فيسبوك", youtube: "يوتيوب", instagram: "إنستجرام", tiktok: "تيك توك", kwai: "كواي" };
     const items = Object.entries(MKM.social).filter(([, url]) => url);
     box.innerHTML = items.map(([k, url]) => `<a href="${url}" target="_blank" rel="noopener" aria-label="${names[k]}" title="${names[k]}"><span class="social-icon social-icon-${k}" aria-hidden="true"></span></a>`).join("");
     box.hidden = items.length === 0;

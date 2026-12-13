@@ -930,3 +930,69 @@ body,
 @media(max-width:991px){.intro-departments{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:767px){.intro-departments{grid-template-columns:1fr 1fr;gap:.6rem;margin-top:1.25rem}.intro-dept-card{min-height:82px;padding:.7rem;gap:.55rem}.intro-dept-card img{width:34px;height:34px}.intro-dept-card strong{font-size:.82rem}.intro-dept-card small{font-size:.68rem}}
 @media(max-width:420px){.intro-departments{grid-template-columns:1fr}.intro-dept-card{min-height:74px}}
+
+
+/* Requested final chrome: navy surfaces with bold off-white text */
+.site-header,
+.homepage-palette .site-header,
+.design-page .site-header { background:var(--ink)!important;border-bottom:1px solid var(--aqua)!important; }
+.site-header .brand,
+.site-header .brand-text,
+.site-header .nav-link,
+.homepage-palette .site-header .brand,
+.homepage-palette .site-header .nav-link,
+.design-page .site-header .brand,
+.design-page .site-header .nav-link { color:var(--offwhite)!important;font-weight:700!important; }
+.site-header .brand span,
+.homepage-palette .site-header .brand span,
+.design-page .site-header .brand span { color:var(--aqua)!important;font-weight:700!important; }
+.site-header .nav-link:hover,
+.site-header .nav-link.active,
+.homepage-palette .site-header .nav-link:hover,
+.homepage-palette .site-header .nav-link.active,
+.design-page .site-header .nav-link:hover,
+.design-page .site-header .nav-link.active { color:var(--aqua)!important; }
+.site-header .nav-link::after { background:var(--aqua)!important; }
+.site-header .btn-mkm,
+.site-header .btn-signal { background:var(--aqua)!important;color:var(--ink)!important;font-weight:700!important;border-color:var(--aqua)!important; }
+.site-header .btn-mkm:hover,
+.site-header .btn-signal:hover { background:var(--offwhite)!important;color:var(--ink)!important;border-color:var(--offwhite)!important; }
+.navbar-toggler { border-color:var(--aqua)!important; }
+.navbar-toggler-icon { filter:brightness(0) invert(1)!important; }
+.site-header .logo-svg,
+.site-footer .logo-svg { filter:drop-shadow(0 5px 9px rgba(0,0,0,.48)) drop-shadow(0 0 5px rgba(0,184,212,.25)); }
+
+.site-footer { background:var(--ink)!important;color:var(--offwhite)!important;border-top:1px solid var(--aqua); }
+.site-footer .brand,
+.site-footer .brand-text,
+.site-footer h6,
+.site-footer p,
+.site-footer .copy,
+.site-footer a { color:var(--offwhite)!important;font-weight:700!important; }
+.site-footer .brand span { color:var(--aqua)!important;font-weight:700!important; }
+.site-footer a:hover { color:var(--aqua)!important; }
+.site-footer .footer-wa-btn { background:var(--aqua)!important;color:var(--ink)!important;font-weight:700!important;border-color:var(--aqua)!important; }
+.site-footer .footer-wa-btn:hover { background:var(--offwhite)!important;color:var(--ink)!important;border-color:var(--offwhite)!important; }
+.site-footer .copy { border-top-color:rgba(224,248,251,.26)!important; }
+@media(min-width:768px){ .site-footer .row > div:nth-child(3){ border-inline-start:1px solid rgba(224,248,251,.32);padding-inline-start:2rem; } }
+.site-footer .social-icons a { border-color:rgba(224,248,251,.55);background:rgba(255,255,255,.06);color:var(--offwhite)!important; }
+.site-footer .social-icons a:hover { background:var(--aqua);color:var(--ink)!important;border-color:var(--aqua); }
+.social-icon-kwai { -webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M7 3h3v7.1l5-7.1h3.7l-4.9 6.8c2.5.6 4.2 2.5 4.8 5.2.4 1.8.4 3.3.4 5H16c0-1.6-.1-2.6-.4-3.8-.4-1.8-1.5-2.7-3.6-2.7H10V21H7V3Z'/%3E%3C/svg%3E") center/contain no-repeat;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M7 3h3v7.1l5-7.1h3.7l-4.9 6.8c2.5.6 4.2 2.5 4.8 5.2.4 1.8.4 3.3.4 5H16c0-1.6-.1-2.6-.4-3.8-.4-1.8-1.5-2.7-3.6-2.7H10V21H7V3Z'/%3E%3C/svg%3E") center/contain no-repeat; }
+
+/* Design-page service cards: alternating panes with a staggered editorial rhythm */
+.design-page main > .section:nth-of-type(2) .row > div:nth-child(odd) .form-box { background:linear-gradient(145deg,#101a38,#1d3264)!important;color:var(--offwhite)!important;border-color:var(--aqua)!important;transform:translateY(0); }
+.design-page main > .section:nth-of-type(2) .row > div:nth-child(even) .form-box { background:var(--offwhite)!important;color:var(--ink)!important;border-color:var(--gold)!important;transform:translateY(1.2rem); }
+.design-page main > .section:nth-of-type(2) .form-box { position:relative;overflow:hidden;box-shadow:0 18px 36px rgba(16,26,56,.12);transition:transform .25s ease,box-shadow .25s ease,border-color .25s ease; }
+.design-page main > .section:nth-of-type(2) .form-box::after { content:"";position:absolute;width:130px;height:130px;border:1px solid currentColor;opacity:.16;transform:rotate(28deg);inset-inline-end:-58px;inset-block-end:-58px;pointer-events:none; }
+.design-page main > .section:nth-of-type(2) .form-box:hover { transform:translateY(-6px)!important;box-shadow:0 24px 44px rgba(0,184,212,.18); }
+.design-page main > .section:nth-of-type(2) .row > div:nth-child(odd) .form-box h3,
+.design-page main > .section:nth-of-type(2) .row > div:nth-child(odd) .form-box .lead-sm,
+.design-page main > .section:nth-of-type(2) .row > div:nth-child(odd) .form-box li { color:var(--offwhite)!important; }
+.design-page main > .section:nth-of-type(2) .row > div:nth-child(even) .form-box h3,
+.design-page main > .section:nth-of-type(2) .row > div:nth-child(even) .form-box .lead-sm,
+.design-page main > .section:nth-of-type(2) .row > div:nth-child(even) .form-box li { color:var(--ink)!important; }
+.design-page main > .section:nth-of-type(2) .row > div:nth-child(odd) .form-box .btn-mkm { background:var(--aqua)!important;color:var(--ink)!important; }
+.design-page main > .section:nth-of-type(2) .row > div:nth-child(even) .form-box .btn-mkm { background:var(--ink)!important;color:var(--offwhite)!important; }
+.design-page main > .section:nth-of-type(2) .row > div:nth-child(odd) .service-index { background:var(--aqua);color:var(--ink); }
+.design-page main > .section:nth-of-type(2) .row > div:nth-child(even) .service-index { background:var(--gold);color:var(--ink); }
+@media(max-width:767px){ .design-page main > .section:nth-of-type(2) .row > div:nth-child(even) .form-box { transform:none; } }

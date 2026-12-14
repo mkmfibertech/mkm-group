@@ -80,12 +80,17 @@ function initScrollAnimations() {
     ".section > .container > .row, .section > .container > .dept, " +
     ".section > .container > .project, .section > .container > .form-box, " +
     ".section > .container > .course-list, .section > .container > .table-responsive, " +
-    ".section > .container > .vendors"
+    ".section > .container > .vendors, .workflow-step, .gallery-tile, " +
+    ".website-package, .software-card, .design-page .trio-box, " +
+    ".design-page .hero-point-btn, .site-footer .footer-nav a, .site-footer .footer-follow"
   );
 
   targets.forEach((el, index) => {
     el.classList.add("reveal-on-scroll");
     el.style.setProperty("--reveal-delay", `${Math.min(index % 5, 4) * 70}ms`);
+    if (el.matches(".workflow-step, .gallery-tile, .website-package, .software-card, .design-page .trio-box")) {
+      el.classList.add("reveal-card");
+    }
   });
 
   if (!("IntersectionObserver" in window)) {

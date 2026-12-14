@@ -1129,3 +1129,41 @@ body,
   .design-page .trio-service-featured{padding:1rem}
   .design-page .trio-printers{text-align:center}
 }
+
+
+/* ===== Scroll motion and compact footer refinement ===== */
+.reveal-on-scroll.reveal-card{
+  transform:translateY(28px) scale(.98);
+  transition:opacity .7s ease,transform .7s cubic-bezier(.22,1,.36,1),box-shadow .25s ease;
+}
+.reveal-on-scroll.reveal-card.is-visible{transform:none}
+.design-page .hero-trio .trio-box.reveal-on-scroll{transition-duration:.75s}
+.design-page .hero-trio .trio-box:nth-child(2){transition-delay:100ms}
+.design-page .hero-trio .trio-box:nth-child(3){transition-delay:180ms}
+.workflow-step,.gallery-tile,.website-package,.software-card{will-change:transform}
+
+.site-footer{padding:1.8rem 0 .8rem!important}
+.site-footer .container{display:flex;flex-direction:column;align-items:center;text-align:center}
+.footer-brand-block{width:100%;max-width:760px}
+.footer-brand-block .brand{margin-bottom:.25rem!important}
+.footer-brand-block .logo-svg{width:48px;height:48px}
+.footer-brand-block p{font-size:.88rem;line-height:1.6;opacity:.92}
+.footer-nav{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:.25rem .95rem;width:100%;max-width:920px;margin:.9rem auto .75rem;padding:.7rem 0;border-block:1px solid rgba(224,248,251,.26)}
+.footer-nav a{font-size:.88rem;line-height:1.6;text-decoration:none;white-space:nowrap;transition:color .2s ease,transform .2s ease}
+.footer-nav a:hover{transform:translateY(-2px)}
+.footer-follow{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:.65rem;width:100%;min-height:0}
+.footer-follow h6{margin:0;font-size:.9rem}
+.footer-follow .footer-wa-btn{margin:0;padding:.35rem .85rem;font-size:.86rem}
+.site-footer .social-icons{margin:0!important;gap:.4rem}
+.site-footer .social-icons a{width:2rem;height:2rem}
+.site-footer .copy{width:100%;margin-top:1rem!important;padding-top:.65rem!important;font-size:.78rem}
+@media(max-width:575px){
+  .site-footer{padding-top:1.35rem!important}
+  .footer-nav{gap:.15rem .7rem;margin-top:.65rem;padding:.6rem .25rem}
+  .footer-nav a{font-size:.8rem}
+  .footer-follow{gap:.45rem}
+}
+@media(prefers-reduced-motion:reduce){
+  .reveal-on-scroll,.reveal-on-scroll.reveal-card{opacity:1;transform:none;transition:none}
+  .workflow-step,.gallery-tile,.website-package,.software-card,.footer-nav a{will-change:auto;transition:none!important}
+}

@@ -1192,3 +1192,17 @@ body,
 .design-page #design-request .btn-mkm{position:relative;z-index:1;background:linear-gradient(100deg,var(--design-navy),#1d3264)!important;color:var(--design-aqua-soft)!important;border:1px solid var(--design-aqua);border-radius:12px;padding:.85rem 1rem;font-weight:800;letter-spacing:.01em;box-shadow:0 10px 22px rgba(16,26,56,.18);transition:transform .2s ease,box-shadow .2s ease,background .2s ease}
 .design-page #design-request .btn-mkm:hover{background:linear-gradient(100deg,var(--design-aqua),#5bd5e3)!important;color:var(--design-navy)!important;transform:translateY(-3px);box-shadow:0 15px 28px rgba(0,184,212,.25)}
 @media(max-width:575px){.design-page #design-request .form-box{padding:1.5rem 1.1rem;border-radius:19px}.design-page .request-kicker::before,.design-page .request-kicker::after{width:1rem}}
+
+/* ===== Contact page: single-column flow and Cairo typography ===== */
+.contact-page,.homepage-palette{font-family:"Cairo",system-ui,sans-serif}
+.contact-layout{max-width:920px;margin-inline:auto}
+.contact-layout>[class*="col-"]{width:100%}
+.contact-page .contact-list{max-width:920px;margin-inline:auto}
+.contact-page .quote-form{max-width:920px;margin-inline:auto}
+.contact-page .quote-summary{position:static;max-width:920px;margin-inline:auto}
+.contact-page .quote-summary h3{font-size:clamp(1.2rem,2.5vw,1.5rem)}
+.contact-page .section-kicker{color:var(--aqua)}
+@media(max-width:767px){
+  .contact-page .contact-layout{padding-inline:.25rem}
+  .contact-page .contact-list,.contact-page .quote-form,.contact-page .quote-summary{border-radius:16px}
+}

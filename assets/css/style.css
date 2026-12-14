@@ -1206,3 +1206,26 @@ body,
   .contact-page .contact-layout{padding-inline:.25rem}
   .contact-page .contact-list,.contact-page .quote-form,.contact-page .quote-summary{border-radius:16px}
 }
+
+/* ===== Learning page: title, fiber track first, programming track inactive ===== */
+.learning-page{font-family:"Cairo",system-ui,sans-serif}
+.learning-hero{padding:2rem 0 1.8rem!important}
+.learning-hero .section-kicker{display:inline-block;color:var(--aqua);font-weight:800;margin-bottom:.35rem}
+.learning-hero h1{margin-bottom:.35rem}
+.learning-hero p{margin-bottom:0;max-width:44rem}
+.learning-section .row{align-items:stretch}
+.learning-section .form-box{height:100%;border-radius:18px;box-shadow:0 12px 28px rgba(16,26,56,.07)}
+.learning-section .fiber-section .form-box{border:1px solid var(--aqua);background:linear-gradient(145deg,#e0f8fb,#faf8f1)!important;box-shadow:0 16px 32px rgba(0,184,212,.14)}
+.learning-section .fiber-section h3{color:var(--ink)}
+.learning-section .fiber-section .player{box-shadow:0 10px 22px rgba(16,26,56,.14)}
+.programming-section{opacity:.72}
+.programming-section .form-box{background:linear-gradient(145deg,#f1f1ed,#faf8f1)!important;border-style:dashed;border-color:#b8c4c4;box-shadow:none}
+.course-status{display:inline-flex;align-items:center;border-radius:999px;padding:.22rem .65rem;font-size:.74rem;font-weight:800;margin-bottom:.6rem}
+.course-status-inactive{background:#e4e8e7;color:#5d6a6c;border:1px solid #c5d0cf}
+@media(min-width:992px){
+  .learning-section .fiber-section{order:-1}
+  .learning-section .programming-section{order:0}
+}
+@media(max-width:991px){
+  .learning-section .fiber-section{order:-1}
+}

@@ -4,28 +4,47 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>أكاديمية | MKM</title>
-  <meta name="description" content="تعليم عن بعد مجاني للثانوية العامة قسم البرمجة، وكورسات البيع على أمازون وجوميا، من MKM Group.">
+  <meta name="description" content="تعليم مجاني في الفايبر والشبكات، مع مسارات البرمجة والتجارة الإلكترونية من MKM Group.">
   <meta property="og:title" content="أكاديمية  MKM | MKM Group">
   <meta property="og:locale" content="ar_EG">
   <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.rtl.min.css" rel="stylesheet">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <meta name="theme-color" content="#101A38">
   <link href="assets/css/style.css" rel="stylesheet">
 </head>
-<body>
+<body class="learning-page">
   <div data-include="header"></div>
 
   <main>
-           <section class="section alt">
+    <section class="hero hero-sm learning-hero">
+      <div class="container">
+        <span class="section-kicker">MKM Academy</span>
+        <h1>التعليم المجاني</h1>
+        <p>ابدأ وتعلّم خطوة بخطوة في مسارات الفايبر والشبكات والبرمجة والتجارة الإلكترونية.</p>
+      </div>
+      <div class="strand" aria-hidden="true"></div>
+    </section>
+
+    <section class="section alt learning-section">
       <div class="container">
         <div class="row g-4">
 
-          <div class="col-lg-4">
+          <div class="col-lg-4 fiber-section" id="fiber-section" hidden>
             <div class="form-box h-100" style="padding:1.25rem">
-              <h3 class="h4 fw-bold">ثانويه ثانيه بكالوريا: قسم البرمجة</h3>
-              <p class="lead-sm mb-3">المواد بتتضاف تدريجياً. اللي عليه "متاح" فيه دروس دلوقتي.</p>
+              <span class="section-kicker">مسار عملي</span>
+              <h3 class="h4 fw-bold">تعلّم الفايبر والشبكات</h3>
+              <p class="lead-sm mb-3">فيديوهات عملية مرتبة من قناتنا على يوتيوب.</p>
+              <div class="player" id="fiber-player"></div>
+            </div>
+          </div>
+
+          <div class="col-lg-4 programming-section">
+            <div class="form-box h-100" style="padding:1.25rem">
+              <span class="course-status course-status-inactive">غير نشط حاليًا</span>
+              <h3 class="h4 fw-bold">تعليم البرمجة</h3>
+              <p class="lead-sm mb-3">مسار البرمجة سيتم تفعيله قريبًا. تابع الصفحة لمعرفة موعد بدء الدروس.</p>
               <div class="accordion course-list" id="track-list"></div>
             </div>
           </div>
@@ -35,14 +54,6 @@
               <h3 class="h4 fw-bold">التجارة الإلكترونية</h3>
               <p class="lead-sm mb-3">كورسات عملية للبيع أونلاين على أمازون وجوميا.</p>
               <div class="accordion course-list" id="ecom-list"></div>
-            </div>
-          </div>
-
-          <div class="col-lg-4" id="fiber-section" hidden>
-            <div class="form-box h-100" style="padding:1.25rem">
-              <h3 class="h4 fw-bold">تعلّم الفايبر والشبكات</h3>
-              <p class="lead-sm mb-3">قائمة تشغيل كاملة من قناتنا على يوتيوب.</p>
-              <div class="player" id="fiber-player"></div>
             </div>
           </div>
 
@@ -59,12 +70,10 @@
     const COURSES = {
       track: [
         {
-          title: "اسم المادة",
-          desc: "وصف قصير للمادة.",
-          status: "available",
-          lessons: [
-            { title: "الدرس 1: المقدمة", url: "https://youtu.be/4WSzZF_Rpus" }
-          ]
+          title: "مسار البرمجة — قريبًا",
+          desc: "سيتم إضافة الدروس وتفعيل المسار قريبًا.",
+          status: "soon",
+          lessons: []
         }
       ],
       ecommerce: [

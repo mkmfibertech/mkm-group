@@ -7,10 +7,10 @@ const MKM = {
   area: "",                            // مثال: "القاهرة والجيزة" — يظهر في صفحة اتصل بنا لو اتكتب
   hours: "",                           // مثال: "السبت إلى الخميس، 10 ص – 8 م"
   social: {                            // اترك الفاضي فاضي — مش هيظهر. أضف الرابط لما الحساب يتحول
-    facebook: "https://www.facebook.com/mkmfibertechno",
+    facebook: "https://www.facebook.com/mkmgroup.tech/",
     youtube: "https://www.youtube.com/@mkmgrouptech",
     instagram: "https://www.instagram.com/mkm.group.tech",
-    tiktok: "https://www.tiktok.com/@mkmfibertechno",
+    tiktok: "https://www.tiktok.com/@mkm.group.tech",
     kwai: "https://www.kwai.com/@mkmfibertechno"
   }
 };

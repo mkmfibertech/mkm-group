@@ -31,6 +31,16 @@
       <div class="container">
         <div class="row g-4">
 
+
+         <div class="col-lg-4 design-section" id="design-section" hidden>
+            <div class="form-box h-100" style="padding:1.25rem">
+              <span class="course-status course-status-inactive"></span>
+              <h3 class="h4 fw-bold">تعليم التصميم </h3>
+              <p class="lead-sm mb-3"> فيديوهات عملية مرتبة من قناتنا على يوتيوب</p>
+               <div class="player" id="design-player"></div>
+            </div>
+          </div>
+
           <div class="col-lg-4 fiber-section" id="fiber-section" hidden>
             <div class="form-box h-100" style="padding:1.25rem">
               <span class="section-kicker">مسار عملي</span>
@@ -40,15 +50,7 @@
             </div>
           </div>
 
-          <div class="col-lg-4 programming-section">
-            <div class="form-box h-100" style="padding:1.25rem">
-              <span class="course-status course-status-inactive"></span>
-              <h3 class="h4 fw-bold">تعليم التصميم </h3>
-              <p class="lead-sm mb-3"> فيديوهات عملية مرتبة من قناتنا على يوتيوب</p>
-              <div class="accordion course-list" id="track-list"></div>
-            </div>
-          </div>
-
+          
           <div class="col-lg-4">
             <div class="form-box h-100" style="padding:1.25rem">
               <h3 class="h4 fw-bold">التجارة الإلكترونية</h3>
@@ -130,7 +132,19 @@
     });
     renderCourses(COURSES.track, document.getElementById("track-list"), "t");
     renderCourses(COURSES.ecommerce, document.getElementById("ecom-list"), "e");
-    // قائمة تشغيل الفايبر: الصق رابط القائمة هنا (اتركه فاضي لإخفاء القسم)
+
+ // قائمة تشغيل التصميمات designs: الصق رابط القائمة هنا (اتركه فاضي لإخفاء القسم)
+     const DESIGNS_PLAYLIST_URL = "https://www.youtube.com/playlist?list=PLGT8uH7QlXKo";
+    (function () {
+      const m = String(DESIGN_PLAYLIST_URL).match(/list=([\w-]+)/);
+      if (!m) return;
+      document.getElementById("design-player").innerHTML =
+        `<iframe src="https://www.youtube-nocookie.com/embed/videoseries?list=${m[1]}&rel=0"
+          title="قائمة تشغيل التصميمات" allow="encrypted-media; picture-in-picture" allowfullscreen loading="lazy"></iframe>`;
+      document.getElementById("DESIGN-section").hidden = false;
+    })();
+    
+    // قائمة تشغيل الفايبرfiber optic ftth: الصق رابط القائمة هنا (اتركه فاضي لإخفاء القسم)
     const FIBER_PLAYLIST_URL = "https://www.youtube.com/playlist?list=PLJh_0Jqq77XTOpfq7bsHRDPOwtChUurah";
     (function () {
       const m = String(FIBER_PLAYLIST_URL).match(/list=([\w-]+)/);

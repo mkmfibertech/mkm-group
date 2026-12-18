@@ -31,16 +31,17 @@
       <div class="container">
         <div class="row g-4">
 
-
-         <div class="col-lg-4 design-section" id="design-section" hidden>
+          <!-- قسم التصميم: مخفي لحد ما قائمة التشغيل تتحمل. المهم: id القسم و id المشغّل لازم يطابقوا اللي في الجافاسكريبت -->
+          <div class="col-lg-4 design-section" id="design-section" hidden>
             <div class="form-box h-100" style="padding:1.25rem">
               <span class="course-status course-status-inactive"></span>
               <h3 class="h4 fw-bold">تعليم التصميم </h3>
               <p class="lead-sm mb-3"> فيديوهات عملية مرتبة من قناتنا على يوتيوب</p>
-               <div class="player" id="design-player"></div>
+              <div class="player" id="design-player"></div>
             </div>
           </div>
 
+          <!-- قسم الفايبر -->
           <div class="col-lg-4 fiber-section" id="fiber-section" hidden>
             <div class="form-box h-100" style="padding:1.25rem">
               <span class="section-kicker">مسار عملي</span>
@@ -50,7 +51,7 @@
             </div>
           </div>
 
-          
+          <!-- قسم التجارة الإلكترونية -->
           <div class="col-lg-4">
             <div class="form-box h-100" style="padding:1.25rem">
               <h3 class="h4 fw-bold">التجارة الإلكترونية</h3>
@@ -98,6 +99,7 @@
         : `<li><a class="lesson-btn" href="${l.url}" target="_blank" rel="noopener">${l.title}</a></li>`; // فيسبوك/تيك توك/إلخ
     }
     function renderCourses(list, el, prefix) {
+      if (!el) return;   // لو القسم اتشال من الصفحة ما يبوّظش باقي الكود
       el.innerHTML = list.map((c, i) => {
         const id = `${prefix}${i}`;
         const soon = c.status !== "available";
@@ -130,30 +132,26 @@
       btn.classList.add("on");
       player.scrollIntoView({ behavior: "smooth", block: "nearest" });
     });
-    renderCourses(COURSES.track, document.getElementById("track-list"), "t");
     renderCourses(COURSES.ecommerce, document.getElementById("ecom-list"), "e");
 
- // قائمة تشغيل التصميمات designs: الصق رابط القائمة هنا (اتركه فاضي لإخفاء القسم)
-     const DESIGNS_PLAYLIST_URL = "https://www.youtube.com/playlist?list=PLGT8uH7QlXKo";
-    (function () {
-      const m = String(DESIGN_PLAYLIST_URL).match(/list=([\w-]+)/);
-      if (!m) return;
-      document.getElementById("design-player").innerHTML =
-        `<iframe src="https://www.youtube-nocookie.com/embed/videoseries?list=${m[1]}&rel=0"
-          title="قائمة تشغيل التصميمات" allow="encrypted-media; picture-in-picture" allowfullscreen loading="lazy"></iframe>`;
-      document.getElementById("DESIGN-section").hidden = false;
-    })();
-    
-    // قائمة تشغيل الفايبرfiber optic ftth: الصق رابط القائمة هنا (اتركه فاضي لإخفاء القسم)
+    // ===== قوائم يوتيوب =====
+    // دالة واحدة لكل القوائم: (رابط القائمة، id المشغّل، id القسم، عنوان المشغّل)
+    // لو الرابط فاضي أو القسم مش موجود، القسم بيفضل مخفي ومفيش أي خطأ.
+    function showPlaylist(url, playerId, sectionId, title) {
+      const m = String(url).match(/list=([\w-]+)/);
+      const player = document.getElementById(playerId), section = document.getElementById(sectionId);
+      if (!m || !player || !section) return;
+      player.innerHTML = `<iframe src="https://www.youtube-nocookie.com/embed/videoseries?list=${m[1]}&rel=0"
+        title="${title}" allow="encrypted-media; picture-in-picture" allowfullscreen loading="lazy"></iframe>`;
+      section.hidden = false;
+    }
+
+    // الصق رابط كل قائمة هنا (اتركه فاضي لإخفاء القسم)
+    const DESIGN_PLAYLIST_URL = "https://www.youtube.com/playlist?list=PLGT8uH7QlXKo";
     const FIBER_PLAYLIST_URL = "https://www.youtube.com/playlist?list=PLJh_0Jqq77XTOpfq7bsHRDPOwtChUurah";
-    (function () {
-      const m = String(FIBER_PLAYLIST_URL).match(/list=([\w-]+)/);
-      if (!m) return;
-      document.getElementById("fiber-player").innerHTML =
-        `<iframe src="https://www.youtube-nocookie.com/embed/videoseries?list=${m[1]}&rel=0"
-          title="قائمة تشغيل الفايبر" allow="encrypted-media; picture-in-picture" allowfullscreen loading="lazy"></iframe>`;
-      document.getElementById("fiber-section").hidden = false;
-    })();
+
+    showPlaylist(DESIGN_PLAYLIST_URL, "design-player", "design-section", "قائمة تشغيل التصميم");
+    showPlaylist(FIBER_PLAYLIST_URL, "fiber-player", "fiber-section", "قائمة تشغيل الفايبر");
   </script>
 </body>
 </html>

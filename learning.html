@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>أكاديمية | MKM</title>
-  <meta name="description" content="تعليم مجاني في الفايبر والشبكات، مع مسارات التصميم والتجارة الإلكترونية من MKM Group.">
+  <meta name="description" content="تعليم مجاني في الفايبر والشبكات، مع مسارات البرمجة والتجارة الإلكترونية من MKM Group.">
   <meta property="og:title" content="أكاديمية  MKM | MKM Group">
   <meta property="og:locale" content="ar_EG">
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -52,10 +52,11 @@
           </div>
 
           <!-- قسم التجارة الإلكترونية -->
-          <div class="col-lg-4">
+          <div class="col-lg-4 marketing-section" id="marketing-section">
             <div class="form-box h-100" style="padding:1.25rem">
               <h3 class="h4 fw-bold">التجارة الإلكترونية</h3>
               <p class="lead-sm mb-3">كورسات عملية للبيع أونلاين على أمازون وجوميا.</p>
+              <div class="player mb-3" id="marketing-player" hidden></div>
               <div class="accordion course-list" id="ecom-list"></div>
             </div>
           </div>
@@ -143,6 +144,7 @@
       if (!m || !player || !section) return;
       player.innerHTML = `<iframe src="https://www.youtube-nocookie.com/embed/videoseries?list=${m[1]}&rel=0"
         title="${title}" allow="encrypted-media; picture-in-picture" allowfullscreen loading="lazy"></iframe>`;
+      player.hidden = false;
       section.hidden = false;
     }
 
@@ -153,7 +155,7 @@
 
     showPlaylist(DESIGN_PLAYLIST_URL, "design-player", "design-section", "قائمة تشغيل التصميم");
     showPlaylist(FIBER_PLAYLIST_URL, "fiber-player", "fiber-section", "قائمة تشغيل الفايبر");
-    showPlaylist(MARKETING_PLAYLIST_URL, "marketing-player", "marketing-section", "قائمة تشغيل التجاره الالكترونيه");
+    showPlaylist(MARKETING_PLAYLIST_URL, "marketing-player", "marketing-section", "قائمة تشغيل التجارة الإلكترونية");
   </script>
 </body>
 </html>

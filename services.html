@@ -14,20 +14,98 @@
   <meta name="theme-color" content="#121a26">
   <link href="assets/css/style.css" rel="stylesheet">
   <style>
-    /* أربع مربعات الخدمات (إطار ذهبي) + نوافذ التفاصيل */
-    .svc-card{position:relative;display:flex;flex-direction:column;height:100%;background:#fff;border:2px solid var(--gold,var(--accent,#c9a227));border-radius:14px;padding:1.5rem 1.3rem 1.3rem;box-shadow:0 0 0 5px rgba(201,162,39,.10);transition:transform .2s,box-shadow .2s}
-    .svc-card:hover{transform:translateY(-4px);box-shadow:0 10px 26px rgba(0,0,0,.10),0 0 0 5px rgba(201,162,39,.18)}
-    .svc-num{width:2.4rem;height:2.4rem;border-radius:50%;background:#121a26;color:#fff;display:grid;place-items:center;font-weight:700;margin-bottom:.8rem}
-    .svc-card h2{font-size:1.25rem;font-weight:700;margin:0 0 .2rem}
-    .svc-sub{color:#5b6b7a;font-size:.9rem;margin:0 0 .8rem}
-    .svc-card ul{list-style:none;padding:0;margin:0 0 1.1rem;flex:1}
-    .svc-card li{padding:.4rem 0;border-top:1px solid var(--line,#ded9cc);font-size:.95rem}
-    .svc-card li::before{content:"✓";color:var(--gold-deep,var(--accent-deep,#8a6d0b));margin-inline-end:.5rem;font-weight:700}
-    .svc-actions{display:flex;flex-direction:column;gap:.5rem}
-    @media(prefers-reduced-motion:reduce){.svc-card{transition:none}.svc-card:hover{transform:none}}
-    .svc-modal .modal-content{border:3px solid var(--gold,var(--accent,#c9a227));border-radius:14px;box-shadow:0 0 0 6px rgba(201,162,39,.18)}
-    .svc-modal .modal-header{background:#121a26;color:#fff;border-bottom:3px solid var(--gold,var(--accent,#c9a227))}
-    .svc-modal .modal-title{color:#fff}
+    /* ===== لوحة الألوان الموحّدة: أوف وايت دافي · أكوا · كحلي ملوكي · ذهبي (مفيش أبيض ولا أسود) ===== */
+    :root{--m-navy:#101A38; --m-aqua:#22bfd0; --m-gold:#d4af37; --m-cream:#f6f1e2; --m-cream2:#efe8d3; --m-soft:rgba(16,26,56,.74)}
+    body{background:var(--m-cream); color:var(--m-navy)}
+    .section.alt{background:var(--m-cream2)}
+    .lead-sm{color:var(--m-soft)}
+    .hero{color:var(--m-cream)}
+    .hero p{color:rgba(246,241,226,.82)}
+    .form-box{background:var(--m-cream); color:var(--m-navy); border:1px solid rgba(16,26,56,.18)}
+    .form-control,.form-select{background-color:var(--m-cream); color:var(--m-navy); border:1px solid rgba(16,26,56,.3)}
+    .form-control:focus,.form-select:focus{background-color:var(--m-cream); color:var(--m-navy); border-color:var(--m-aqua); box-shadow:0 0 0 .2rem rgba(34,191,208,.3)}
+    .border-top{border-color:rgba(16,26,56,.18)!important}
+    .cat-title{color:var(--m-navy); display:inline-block; padding-bottom:.15rem; border-bottom:2px solid var(--m-gold)}
+    .plan{background:var(--m-cream); border:1px solid rgba(16,26,56,.18)}
+    .plan-main{background:var(--m-navy); color:var(--m-cream); border-color:var(--m-navy)}
+    .vendors span{border-color:rgba(16,26,56,.3); color:var(--m-navy)}
+    .badge-soon{background:rgba(16,26,56,.12); color:var(--m-navy)}
+    .btn-mkm{background:var(--m-navy); color:var(--m-cream)}
+    .btn-mkm:hover{background:var(--m-gold); color:var(--m-navy)}
+
+    /* ===== مربعات الخدمات: توهّج نيون هادي بدل النقوش ===== */
+    .svc-card{
+      position:relative; overflow:hidden; isolation:isolate;
+      display:flex; flex-direction:column; height:100%;
+      border-radius:18px; padding:1.9rem 1.3rem 1.3rem;
+      transition:transform .3s ease, box-shadow .3s ease;
+    }
+    .svc-card > *{position:relative; z-index:1}
+    /* الستروك من فوق: كحلي ← تركواز ← ذهبي */
+    .svc-card::before{content:""; position:absolute; inset:0 0 auto 0; height:5px; z-index:2}
+    /* لمعة بتعدّي على الكارت وقت الوقوف عليه */
+    .svc-card::after{content:""; position:absolute; top:0; bottom:0; left:-90%; width:55%; z-index:0; pointer-events:none;
+      background:linear-gradient(105deg,transparent,rgba(246,241,226,.22),transparent); transform:skewX(-18deg); transition:left .9s ease}
+    .svc-card:hover{transform:translateY(-6px) scale(1.012)}
+    .svc-card:hover::after{left:140%}
+
+    /* الأول والتالت: كحلي + توهّج أكوا */
+    .svc-navy{
+      color:var(--m-cream);
+      background:
+        radial-gradient(circle at 88% -6%, rgba(34,191,208,.48), transparent 52%),
+        radial-gradient(circle at 4% 106%, rgba(212,175,55,.24), transparent 48%),
+        var(--m-navy);
+      box-shadow:0 0 0 1px rgba(34,191,208,.65), 0 0 24px rgba(34,191,208,.30), 0 12px 28px rgba(16,26,56,.28);
+    }
+    .svc-navy:hover{box-shadow:0 0 0 1px var(--m-aqua), 0 0 40px rgba(34,191,208,.55), 0 18px 36px rgba(16,26,56,.34)}
+    .svc-navy::before{background:linear-gradient(90deg,#3a5bc0,var(--m-aqua) 55%,var(--m-gold))}
+    .svc-navy .svc-num{background:var(--m-aqua); color:var(--m-navy)}
+    .svc-navy .svc-sub{color:rgba(246,241,226,.75)}
+    .svc-card.svc-navy li{border-top-color:rgba(246,241,226,.2)}
+    .svc-navy li::before{color:var(--m-aqua)}
+    .svc-navy .svc-btn{background:var(--m-aqua); color:var(--m-navy)}
+    .svc-navy .svc-more:hover{color:var(--m-gold)}
+
+    /* التاني والرابع: أكوا + توهّج ذهبي */
+    .svc-aqua{
+      color:var(--m-navy);
+      background:
+        radial-gradient(circle at 12% -6%, rgba(246,241,226,.55), transparent 50%),
+        radial-gradient(circle at 96% 106%, rgba(212,175,55,.45), transparent 50%),
+        var(--m-aqua);
+      box-shadow:0 0 0 1px rgba(16,26,56,.5), 0 0 24px rgba(212,175,55,.40), 0 12px 28px rgba(16,26,56,.22);
+    }
+    .svc-aqua:hover{box-shadow:0 0 0 1px var(--m-navy), 0 0 40px rgba(212,175,55,.65), 0 18px 36px rgba(16,26,56,.30)}
+    .svc-aqua::before{background:linear-gradient(90deg,var(--m-navy),#0d8396 55%,var(--m-gold))}
+    .svc-aqua .svc-num{background:var(--m-navy); color:var(--m-cream)}
+    .svc-aqua .svc-sub{color:rgba(16,26,56,.78)}
+    .svc-card.svc-aqua li{border-top-color:rgba(16,26,56,.24)}
+    .svc-aqua li::before{color:var(--m-navy)}
+    .svc-aqua .svc-btn{background:var(--m-navy); color:var(--m-cream)}
+    .svc-aqua .svc-more:hover{color:var(--m-cream)}
+
+    .svc-num{width:2.4rem; height:2.4rem; border-radius:50%; display:grid; place-items:center; font-weight:700; margin-bottom:.8rem}
+    .svc-card h2{font-size:1.25rem; font-weight:700; margin:0 0 .2rem; color:inherit}
+    .svc-sub{font-size:.9rem; margin:0 0 .8rem}
+    .svc-card ul{list-style:none; padding:0; margin:0 0 1.1rem; flex:1}
+    .svc-card li{padding:.4rem 0; border-top:1px solid; font-size:.95rem}
+    .svc-card li::before{content:"✓"; margin-inline-end:.5rem; font-weight:700}
+
+    /* زر اطلب: واضح. وزر كل الخدمات: صغير وهادي */
+    .svc-btn{display:block; box-sizing:border-box; width:100%; text-align:center; font-weight:700; font-size:.97rem; border:0; border-radius:10px; padding:.7rem 1rem; text-decoration:none; transition:background .2s,color .2s}
+    .svc-card .svc-btn:hover{background:var(--m-gold); color:var(--m-navy)}
+    .svc-more{display:block; margin:.7rem auto 0; background:none; border:0; padding:.15rem .4rem; font-size:.82rem; font-weight:500; color:inherit; opacity:.9; text-decoration:underline; text-underline-offset:4px; text-decoration-thickness:1px; cursor:pointer; transition:color .2s,opacity .2s}
+    .svc-more:hover{opacity:1}
+    .svc-card :focus-visible{outline:3px solid var(--m-gold); outline-offset:2px}
+    @media(prefers-reduced-motion:reduce){.svc-card,.svc-card:hover{transition:none; transform:none}.svc-card::after{display:none}}
+
+    /* نوافذ التفاصيل */
+    .svc-modal .modal-content{background:var(--m-cream); color:var(--m-navy); border:3px solid var(--m-gold); border-radius:16px; box-shadow:0 0 0 6px rgba(212,175,55,.2), 0 0 40px rgba(212,175,55,.25)}
+    .svc-modal .modal-header{background:var(--m-navy); color:var(--m-cream); border-bottom:3px solid var(--m-gold)}
+    .svc-modal .modal-title{color:var(--m-cream)}
+    .svc-modal .btn-close{filter:invert(1) sepia(.25) brightness(.96)}
+    .svc-modal .modal-footer{border-top-color:rgba(16,26,56,.15)}
   </style>
 </head>
 <body>
@@ -52,7 +130,7 @@
         <div class="row g-3">
 
           <div class="col-md-6 col-lg-3">
-            <div class="svc-card">
+            <div class="svc-card svc-navy">
               <span class="svc-num">1</span>
               <h2>تركيب وإصلاح الفايبر</h2>
               <p class="svc-sub">للشقق والفلل والشركات والمولات</p>
@@ -63,15 +141,13 @@
                 <li>Pre-test وتسليم WE</li>
                 <li>تركيب وتفعيل ONU / ONT</li>
               </ul>
-              <div class="svc-actions">
-                <button type="button" class="btn btn-mkm" data-bs-toggle="modal" data-bs-target="#m-fiber">كل الخدمات</button>
-                <a class="btn btn-signal" href="#it-request" data-svc="فايبر: تصليح / صيانة كبل أو بوكس">اطلب خدمة</a>
-              </div>
+              <a class="svc-btn" href="#it-request" data-svc="فايبر: تصليح / صيانة كبل أو بوكس">اطلب خدمة فايبر</a>
+              <button type="button" class="svc-more" data-bs-toggle="modal" data-bs-target="#m-fiber">كل الخدمات ←</button>
             </div>
           </div>
 
           <div class="col-md-6 col-lg-3">
-            <div class="svc-card">
+            <div class="svc-card svc-aqua">
               <span class="svc-num">2</span>
               <h2>شبكات الأكسس بوينت</h2>
               <p class="svc-sub">للمنازل والفلل</p>
@@ -82,15 +158,13 @@
                 <li>مد كابلات الشبكة</li>
                 <li>حل ضعف الإشارة</li>
               </ul>
-              <div class="svc-actions">
-                <button type="button" class="btn btn-mkm" data-bs-toggle="modal" data-bs-target="#m-wifi">كل الخدمات</button>
-                <a class="btn btn-signal" href="#it-request" data-svc="أكسس بوينت وشبكة واي فاي (منزل / فيلا)">اطلب خدمة</a>
-              </div>
+              <a class="svc-btn" href="#it-request" data-svc="أكسس بوينت وشبكة واي فاي (منزل / فيلا)">اطلب شبكة أكسس بوينت</a>
+              <button type="button" class="svc-more" data-bs-toggle="modal" data-bs-target="#m-wifi">كل الخدمات ←</button>
             </div>
           </div>
 
           <div class="col-md-6 col-lg-3">
-            <div class="svc-card">
+            <div class="svc-card svc-navy">
               <span class="svc-num">3</span>
               <h2>الكمبيوتر والشبكات</h2>
               <p class="svc-sub">للأفراد والشركات</p>
@@ -101,15 +175,13 @@
                 <li>فايروول وحجب المواقع</li>
                 <li>نسخ احتياطي Backup</li>
               </ul>
-              <div class="svc-actions">
-                <button type="button" class="btn btn-mkm" data-bs-toggle="modal" data-bs-target="#m-pc">كل الخدمات</button>
-                <a class="btn btn-signal" href="#it-request" data-svc="صيانة كمبيوتر / لاب توب">اطلب خدمة</a>
-              </div>
+              <a class="svc-btn" href="#it-request" data-svc="صيانة كمبيوتر / لاب توب">اطلب صيانة كمبيوتر وشبكات</a>
+              <button type="button" class="svc-more" data-bs-toggle="modal" data-bs-target="#m-pc">كل الخدمات ←</button>
             </div>
           </div>
 
           <div class="col-md-6 col-lg-3">
-            <div class="svc-card">
+            <div class="svc-card svc-aqua">
               <span class="svc-num">4</span>
               <h2>عقود الصيانة</h2>
               <p class="svc-sub">شهرية أو سنوية</p>
@@ -120,10 +192,8 @@
                 <li>دعم عبر واتساب</li>
                 <li>أولوية عند الأعطال</li>
               </ul>
-              <div class="svc-actions">
-                <button type="button" class="btn btn-mkm" data-bs-toggle="modal" data-bs-target="#m-contracts">التفاصيل</button>
-                <a class="btn btn-signal" href="#it-request" data-svc="عقد صيانة: شركة">اطلب عرض</a>
-              </div>
+              <a class="svc-btn" href="#it-request" data-svc="عقد صيانة: شركة">اطلب عقد صيانة</a>
+              <button type="button" class="svc-more" data-bs-toggle="modal" data-bs-target="#m-contracts">التفاصيل ←</button>
             </div>
           </div>
 
@@ -190,7 +260,7 @@
   <div class="modal fade svc-modal" id="m-fiber" tabindex="-1" aria-labelledby="m-fiber-t" aria-hidden="true">
     <div class="modal-dialog modal-lg modal-dialog-centered modal-dialog-scrollable"><div class="modal-content">
       <div class="modal-header"><h2 class="modal-title h4 mb-0" id="m-fiber-t">تركيب وإصلاح شبكات الفايبر</h2>
-        <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="إغلاق"></button></div>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="إغلاق"></button></div>
       <div class="modal-body">
         <h3 class="cat-title">صيانات منزلية</h3>
         <ul class="list-unstyled row g-0 mb-4">
@@ -227,7 +297,7 @@
   <div class="modal fade svc-modal" id="m-wifi" tabindex="-1" aria-labelledby="m-wifi-t" aria-hidden="true">
     <div class="modal-dialog modal-lg modal-dialog-centered modal-dialog-scrollable"><div class="modal-content">
       <div class="modal-header"><h2 class="modal-title h4 mb-0" id="m-wifi-t">شبكات الأكسس بوينت (المنازل والفلل)</h2>
-        <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="إغلاق"></button></div>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="إغلاق"></button></div>
       <div class="modal-body">
         <ul class="list-unstyled row g-0 mb-0">
           <li class="col-md-6 py-2 pe-3 border-top">تركيب وبرمجة Access Points</li>
@@ -245,7 +315,7 @@
   <div class="modal fade svc-modal" id="m-pc" tabindex="-1" aria-labelledby="m-pc-t" aria-hidden="true">
     <div class="modal-dialog modal-lg modal-dialog-centered modal-dialog-scrollable"><div class="modal-content">
       <div class="modal-header"><h2 class="modal-title h4 mb-0" id="m-pc-t">إصلاح أجهزة الكمبيوتر والشبكات</h2>
-        <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="إغلاق"></button></div>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="إغلاق"></button></div>
       <div class="modal-body">
         <h3 class="cat-title">الأجهزة</h3>
         <ul class="list-unstyled row g-0 mb-4">
@@ -273,7 +343,7 @@
   <div class="modal fade svc-modal" id="m-contracts" tabindex="-1" aria-labelledby="m-contracts-t" aria-hidden="true">
     <div class="modal-dialog modal-lg modal-dialog-centered modal-dialog-scrollable"><div class="modal-content">
       <div class="modal-header"><h2 class="modal-title h4 mb-0" id="m-contracts-t">عقود الصيانة</h2>
-        <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="إغلاق"></button></div>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="إغلاق"></button></div>
       <div class="modal-body">
         <p class="lead-sm">عقد شهري أو سنوي يخلّي الشبكة والأجهزة تحت المتابعة. التفاصيل بتتحدد حسب الحجم.</p>
         <div class="row g-3">

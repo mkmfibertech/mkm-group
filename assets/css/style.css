@@ -1229,3 +1229,20 @@ body,
 @media(max-width:991px){
   .learning-section .fiber-section{order:-1}
 }
+/* ===== توحيد الألوان على الموقع كله (الصقه في آخر assets/css/style.css) =====
+   اللوحة: أوف وايت دافي · أكوا · كحلي ملوكي · ذهبي. مفيش أبيض صريح ولا أسود.
+   مجرّب على صفحة الخدمات بس. لو صفحة اتغير شكلها، ابعتلي style.css وأظبطه عليه. */
+:root{--m-navy:#101A38; --m-aqua:#22bfd0; --m-gold:#d4af37; --m-cream:#f6f1e2; --m-cream2:#efe8d3; --m-soft:rgba(16,26,56,.74)}
+body{background:var(--m-cream); color:var(--m-navy)}
+.section.alt{background:var(--m-cream2)}
+.lead-sm,.project-body p{color:var(--m-soft)}
+.hero{color:var(--m-cream)}
+.hero p{color:rgba(246,241,226,.82)}
+.form-box,.plan,.project,.pr-item{background:var(--m-cream); color:var(--m-navy); border-color:rgba(16,26,56,.18)}
+.plan-main{background:var(--m-navy); color:var(--m-cream)}
+.form-control,.form-select{background-color:var(--m-cream); color:var(--m-navy); border-color:rgba(16,26,56,.3)}
+.form-control:focus,.form-select:focus{background-color:var(--m-cream); border-color:var(--m-aqua); box-shadow:0 0 0 .2rem rgba(34,191,208,.3)}
+.border-top{border-color:rgba(16,26,56,.18)!important}
+.badge-soon{background:rgba(16,26,56,.12); color:var(--m-navy)}
+.site-footer{color:rgba(246,241,226,.8)}
+.site-footer .brand,.site-footer h6{color:var(--m-cream)}

@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>أكاديمية | MKM</title>
   <meta name="description" content="تعليم مجاني في الفايبر والشبكات، مع مسارات البرمجة والتجارة الإلكترونية من MKM Group.">
-  <meta property="og:title" content="أكاديمية  MKM | MKM Group">
+  <meta property="og:title" content="أكاديمية MKM | MKM Group">
   <meta property="og:site_name" content="MKM Group">
   <meta property="og:image" content="https://mkmfibertech.github.io/mkm-group/assets/images/education.svg">
   <meta property="og:locale" content="ar_EG">
@@ -17,7 +17,6 @@
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <meta name="theme-color" content="#101A38">
   <link href="assets/css/style.css" rel="stylesheet">
-  
 </head>
 <body class="learning-page">
   <div data-include="header"></div>
@@ -25,39 +24,35 @@
   <main>
     <section class="hero hero-sm learning-hero">
       <div class="container">
-       <img class="hero-emblem" src="assets/images/education.svg" alt="IT والشبكات وعقود الصيانة" width="170" height="170">
+        <img class="hero-emblem" src="assets/images/education.svg" alt="IT والشبكات وعقود الصيانة" width="170" height="170">
         <h1>تعليم مجانا</h1>
         <p>ابدأ وتعلّم خطوة بخطوة في مسارات الفايبر والتصميم والتجارة الإلكترونية.</p>
       </div>
       <div class="strand" aria-hidden="true"></div>
-      
     </section>
 
     <section class="section alt learning-section">
       <div class="container">
         <div class="row g-4">
 
-          <!-- قسم التصميم: مخفي لحد ما قائمة التشغيل تتحمل. المهم: id القسم و id المشغّل لازم يطابقوا اللي في الجافاسكريبت -->
           <div class="col-lg-4 design-section" id="design-section" hidden>
             <div class="form-box h-100" style="padding:1.25rem">
               <span class="course-status course-status-inactive"></span>
-              <h3 class="h4 fw-bold">تعليم التصميم </h3>
-              <p class="lead-sm mb-3"> فيديوهات عملية مرتبة من قناتنا على يوتيوب</p>
+              <h3 class="h4 fw-bold">تعليم التصميم</h3>
+              <p class="lead-sm mb-3">فيديوهات عملية مرتبة من قناتنا على يوتيوب</p>
               <div class="player" id="design-player"></div>
             </div>
           </div>
 
-          <!-- قسم الفايبر -->
           <div class="col-lg-4 fiber-section" id="fiber-section" hidden>
             <div class="form-box h-100" style="padding:1.25rem">
               <span class="section-kicker">مسار عملي</span>
-              <h3 class="h4 fw-bold">تعلّم الفايبر </h3>
+              <h3 class="h4 fw-bold">تعلّم الفايبر</h3>
               <p class="lead-sm mb-3">فيديوهات عملية مرتبة من قناتنا على يوتيوب.</p>
               <div class="player" id="fiber-player"></div>
             </div>
           </div>
 
-          <!-- قسم التجارة الإلكترونية -->
           <div class="col-lg-4 marketing-section" id="marketing-section">
             <div class="form-box h-100" style="padding:1.25rem">
               <h3 class="h4 fw-bold">التجارة الإلكترونية</h3>
@@ -76,7 +71,6 @@
 
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
   <script>
-    // بيانات الدروس هنا مباشرة (مش محتاجة ملف courses.js)
     const COURSES = {
       track: [
         {
@@ -88,25 +82,26 @@
       ],
       ecommerce: [
         { title: "البيع على أمازون", desc: "فتح الحساب، تجهيز المنتج، التسعير، الشحن والمرتجعات.", status: "soon", lessons: [] },
-        { title: "ابكالوريا ثانويه 2  ", desc:" ماده البرمجه " .", status: "soon", lessons: [] }
+        { title: "البكالوريا ثانوية 2", desc: "مادة البرمجة.", status: "soon", lessons: [] }
       ]
     };
   </script>
   <script src="assets/js/main.js"></script>
   <script>
-    // يستخرج كود الفيديو من أي رابط يوتيوب (watch / youtu.be / shorts / embed)
     function ytId(url) {
       const m = String(url).match(/(?:youtu\.be\/|v=|shorts\/|embed\/)([\w-]{11})/);
       return m ? m[1] : null;
     }
+
     function lessonItem(l) {
       const id = ytId(l.url);
       return id
         ? `<li><button type="button" class="lesson-btn" data-yt="${id}">${l.title}</button></li>`
-        : `<li><a class="lesson-btn" href="${l.url}" target="_blank" rel="noopener">${l.title}</a></li>`; // فيسبوك/تيك توك/إلخ
+        : `<li><a class="lesson-btn" href="${l.url}" target="_blank" rel="noopener">${l.title}</a></li>`;
     }
+
     function renderCourses(list, el, prefix) {
-      if (!el) return;   // لو القسم اتشال من الصفحة ما يبوّظش باقي الكود
+      if (!el) return;
       el.innerHTML = list.map((c, i) => {
         const id = `${prefix}${i}`;
         const soon = c.status !== "available";
@@ -126,35 +121,35 @@
         </div>`;
       }).join("");
     }
-    // تشغيل الفيديو داخل الصفحة عند الضغط على الدرس (لا يتحمل يوتيوب قبل الضغط)
+
     document.addEventListener("click", e => {
       const btn = e.target.closest("[data-yt]");
       if (!btn) return;
       const body = btn.closest(".accordion-body");
       const player = body.querySelector(".player");
       player.innerHTML = `<iframe src="https://www.youtube-nocookie.com/embed/${btn.dataset.yt}?autoplay=1&rel=0"
-        title="${btn.textContent}" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen loading="lazy"></iframe>`;
+        title="${btn.textContent}" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen loading="lazy"
+        referrerpolicy="strict-origin-when-cross-origin"></iframe>`;
       player.hidden = false;
       body.querySelectorAll(".lesson-btn").forEach(b => b.classList.remove("on"));
       btn.classList.add("on");
       player.scrollIntoView({ behavior: "smooth", block: "nearest" });
     });
+
     renderCourses(COURSES.ecommerce, document.getElementById("ecom-list"), "e");
 
-    // ===== قوائم يوتيوب =====
-    // دالة واحدة لكل القوائم: (رابط القائمة، id المشغّل، id القسم، عنوان المشغّل)
-    // لو الرابط فاضي أو القسم مش موجود، القسم بيفضل مخفي ومفيش أي خطأ.
     function showPlaylist(url, playerId, sectionId, title) {
       const m = String(url).match(/list=([\w-]+)/);
-      const player = document.getElementById(playerId), section = document.getElementById(sectionId);
+      const player = document.getElementById(playerId);
+      const section = document.getElementById(sectionId);
       if (!m || !player || !section) return;
       player.innerHTML = `<iframe src="https://www.youtube-nocookie.com/embed/videoseries?list=${m[1]}&rel=0"
-        title="${title}" allow="encrypted-media; picture-in-picture" allowfullscreen loading="lazy"></iframe>`;
+        title="${title}" allow="encrypted-media; picture-in-picture" allowfullscreen loading="lazy"
+        referrerpolicy="strict-origin-when-cross-origin"></iframe>`;
       player.hidden = false;
       section.hidden = false;
     }
 
-    // الصق رابط كل قائمة هنا (اتركه فاضي لإخفاء القسم)
     const DESIGN_PLAYLIST_URL = "https://www.youtube.com/playlist?list=PLGT8uH7QlXKo";
     const FIBER_PLAYLIST_URL = "https://www.youtube.com/playlist?list=PLJh_0Jqq77XTOpfq7bsHRDPOwtChUurah";
     const MARKETING_PLAYLIST_URL = "https://www.youtube.com/playlist?list=PLJYwLN_CUcVg";
